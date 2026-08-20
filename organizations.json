@@ -5701,7 +5701,9 @@
     {
       "id": "org-d2d78599",
       "canonical": "齐鲁工业大学",
-      "aliases": [],
+      "aliases": [
+        "齐鲁工业大学（山东省科学院）"
+      ],
       "province": "山东",
       "city": "济南"
     },
@@ -5725,6 +5727,97 @@
       "aliases": [],
       "province": "",
       "city": ""
+    },
+    {
+      "id": "org-776cf2d5",
+      "canonical": "上海市曹杨第二中学",
+      "aliases": [],
+      "province": "上海",
+      "city": "上海"
+    },
+    {
+      "id": "org-9fb09c9e",
+      "canonical": "上海纽约大学",
+      "aliases": [],
+      "province": "上海",
+      "city": "上海"
+    },
+    {
+      "id": "org-d7df35f4",
+      "canonical": "东华大学",
+      "aliases": [],
+      "province": "上海",
+      "city": "上海"
+    },
+    {
+      "id": "org-2d683762",
+      "canonical": "华东师范大学第二附属中学闵行紫竹分校",
+      "aliases": [],
+      "province": "上海",
+      "city": "上海"
+    },
+    {
+      "id": "org-b36ece53",
+      "canonical": "向明中学",
+      "aliases": [],
+      "province": "上海",
+      "city": "上海"
+    },
+    {
+      "id": "org-5c8f353a",
+      "canonical": "东北育才学校",
+      "aliases": [],
+      "province": "辽宁",
+      "city": "沈阳"
+    },
+    {
+      "id": "org-182c2037",
+      "canonical": "大连工程学院",
+      "aliases": [],
+      "province": "辽宁",
+      "city": "大连"
+    },
+    {
+      "id": "org-b3158c9d",
+      "canonical": "安庆师范大学",
+      "aliases": [],
+      "province": "安徽",
+      "city": "安庆"
+    },
+    {
+      "id": "org-04b9adf0",
+      "canonical": "安徽大学",
+      "aliases": [],
+      "province": "安徽",
+      "city": "合肥"
+    },
+    {
+      "id": "org-be048e9d",
+      "canonical": "昆明理工大学",
+      "aliases": [],
+      "province": "云南",
+      "city": "昆明"
+    },
+    {
+      "id": "org-fe2de5f1",
+      "canonical": "辽宁省实验中学",
+      "aliases": [],
+      "province": "辽宁",
+      "city": "沈阳"
+    },
+    {
+      "id": "org-8c22f60c",
+      "canonical": "长春财经学院",
+      "aliases": [],
+      "province": "吉林",
+      "city": "长春"
+    },
+    {
+      "id": "org-c34163f6",
+      "canonical": "顺德职业技术大学",
+      "aliases": [],
+      "province": "广东",
+      "city": "佛山"
     }
   ]
 }
