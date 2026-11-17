@@ -1,0 +1,6362 @@
+{
+  "teams": {
+    "A2002": {
+      "members": [
+        {
+          "name": "杜瑜皓",
+          "gender": ""
+        },
+        {
+          "name": "蒋凌宇",
+          "gender": ""
+        },
+        {
+          "name": "许淇文",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1906": {
+      "members": [
+        {
+          "name": "刘海峰",
+          "gender": ""
+        },
+        {
+          "name": "陈诺",
+          "gender": ""
+        },
+        {
+          "name": "徐骁扬",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C0601": {
+      "members": [
+        {
+          "name": "陈煜轩",
+          "gender": ""
+        },
+        {
+          "name": "裴牧达",
+          "gender": ""
+        },
+        {
+          "name": "仇嘉明",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0209": {
+      "members": [
+        {
+          "name": "严子轩",
+          "gender": ""
+        },
+        {
+          "name": "陶钧",
+          "gender": ""
+        },
+        {
+          "name": "邱思宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1301": {
+      "members": [
+        {
+          "name": "施泽徐",
+          "gender": ""
+        },
+        {
+          "name": "庞佳一",
+          "gender": ""
+        },
+        {
+          "name": "郑煦翔",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0103": {
+      "members": [
+        {
+          "name": "刘宇航",
+          "gender": ""
+        },
+        {
+          "name": "岳双泽",
+          "gender": ""
+        },
+        {
+          "name": "夏鹤鸣",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1903": {
+      "members": [
+        {
+          "name": "柯绎思",
+          "gender": ""
+        },
+        {
+          "name": "柯怿憬",
+          "gender": ""
+        },
+        {
+          "name": "谢梓涵",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A2005": {
+      "members": [
+        {
+          "name": "孙培轩",
+          "gender": ""
+        },
+        {
+          "name": "章弥炫",
+          "gender": ""
+        },
+        {
+          "name": "陈哲章",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1004": {
+      "members": [
+        {
+          "name": "柯怀俊",
+          "gender": ""
+        },
+        {
+          "name": "李宸宇",
+          "gender": ""
+        },
+        {
+          "name": "张厚华",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1508": {
+      "members": [
+        {
+          "name": "姚奕",
+          "gender": ""
+        },
+        {
+          "name": "雷宇轩",
+          "gender": ""
+        },
+        {
+          "name": "沈福麟",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0910": {
+      "members": [
+        {
+          "name": "程伟伦",
+          "gender": ""
+        },
+        {
+          "name": "陈易涵",
+          "gender": ""
+        },
+        {
+          "name": "冯睿阳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C0801": {
+      "members": [
+        {
+          "name": "高近仁",
+          "gender": ""
+        },
+        {
+          "name": "曹轩铭",
+          "gender": ""
+        },
+        {
+          "name": "逄锦骏",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C0501": {
+      "members": [
+        {
+          "name": "程元郢",
+          "gender": ""
+        },
+        {
+          "name": "王子帆",
+          "gender": ""
+        },
+        {
+          "name": "卫贤彬",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1802": {
+      "members": [
+        {
+          "name": "徐锐扬",
+          "gender": ""
+        },
+        {
+          "name": "朱天煜",
+          "gender": ""
+        },
+        {
+          "name": "陈铭凯",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1901": {
+      "members": [
+        {
+          "name": "杨智博",
+          "gender": ""
+        },
+        {
+          "name": "肖泽成",
+          "gender": ""
+        },
+        {
+          "name": "马浩博",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0702": {
+      "members": [
+        {
+          "name": "雷钧森",
+          "gender": ""
+        },
+        {
+          "name": "方智鉴",
+          "gender": ""
+        },
+        {
+          "name": "张彭凯",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1710": {
+      "members": [
+        {
+          "name": "李天呈",
+          "gender": ""
+        },
+        {
+          "name": "潘梓睿",
+          "gender": ""
+        },
+        {
+          "name": "郑杞珩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1610": {
+      "members": [
+        {
+          "name": "谢尚航",
+          "gender": ""
+        },
+        {
+          "name": "李俊霖",
+          "gender": ""
+        },
+        {
+          "name": "刘健坤",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0107": {
+      "members": [
+        {
+          "name": "许远正",
+          "gender": ""
+        },
+        {
+          "name": "陈雨翔",
+          "gender": ""
+        },
+        {
+          "name": "方铨铎",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1403": {
+      "members": [
+        {
+          "name": "董睿嘉",
+          "gender": ""
+        },
+        {
+          "name": "孔德锐",
+          "gender": ""
+        },
+        {
+          "name": "刘铭仁",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B2008": {
+      "members": [
+        {
+          "name": "杨钧昊",
+          "gender": ""
+        },
+        {
+          "name": "蔡睿诚",
+          "gender": ""
+        },
+        {
+          "name": "徐中天",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1505": {
+      "members": [
+        {
+          "name": "黄亮",
+          "gender": ""
+        },
+        {
+          "name": "刘玉琢",
+          "gender": ""
+        },
+        {
+          "name": "叶昱圻",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1908": {
+      "members": [
+        {
+          "name": "肖子尧",
+          "gender": ""
+        },
+        {
+          "name": "吴畅",
+          "gender": ""
+        },
+        {
+          "name": "冯政玮",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0601": {
+      "members": [
+        {
+          "name": "姚熙",
+          "gender": ""
+        },
+        {
+          "name": "魏忠浩",
+          "gender": ""
+        },
+        {
+          "name": "朱屹帆",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C0201": {
+      "members": [
+        {
+          "name": "贾孟潼",
+          "gender": ""
+        },
+        {
+          "name": "朱清跃",
+          "gender": ""
+        },
+        {
+          "name": "沈钰川",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0708": {
+      "members": [
+        {
+          "name": "郭鑫源",
+          "gender": ""
+        },
+        {
+          "name": "金继烨",
+          "gender": ""
+        },
+        {
+          "name": "陈彦兴",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0702": {
+      "members": [
+        {
+          "name": "应宸宇",
+          "gender": ""
+        },
+        {
+          "name": "王喆",
+          "gender": ""
+        },
+        {
+          "name": "周学诚",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C0901": {
+      "members": [
+        {
+          "name": "刘熙载",
+          "gender": ""
+        },
+        {
+          "name": "王腾睿",
+          "gender": ""
+        },
+        {
+          "name": "宋俊璁",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A2006": {
+      "members": [
+        {
+          "name": "欧奕阳",
+          "gender": ""
+        },
+        {
+          "name": "张佳艺",
+          "gender": ""
+        },
+        {
+          "name": "司梓翰",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0610": {
+      "members": [
+        {
+          "name": "储文皓",
+          "gender": ""
+        },
+        {
+          "name": "王向前",
+          "gender": ""
+        },
+        {
+          "name": "罗浩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0904": {
+      "members": [
+        {
+          "name": "杨志宸",
+          "gender": ""
+        },
+        {
+          "name": "陈鸿睿",
+          "gender": ""
+        },
+        {
+          "name": "刘亘煊",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0610": {
+      "members": [
+        {
+          "name": "陈泓睿",
+          "gender": ""
+        },
+        {
+          "name": "闵士轩",
+          "gender": ""
+        },
+        {
+          "name": "雷昊喆",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1905": {
+      "members": [
+        {
+          "name": "黄乐逸",
+          "gender": ""
+        },
+        {
+          "name": "许文昊",
+          "gender": ""
+        },
+        {
+          "name": "蒋沛阳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0905": {
+      "members": [
+        {
+          "name": "陈可致",
+          "gender": ""
+        },
+        {
+          "name": "李沛桐",
+          "gender": ""
+        },
+        {
+          "name": "廖致涵",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1405": {
+      "members": [
+        {
+          "name": "何昀羲",
+          "gender": ""
+        },
+        {
+          "name": "傅正航",
+          "gender": ""
+        },
+        {
+          "name": "张智宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0110": {
+      "members": [
+        {
+          "name": "凌子恒",
+          "gender": ""
+        },
+        {
+          "name": "张志心",
+          "gender": ""
+        },
+        {
+          "name": "周遥",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1710": {
+      "members": [
+        {
+          "name": "赖宣宇",
+          "gender": ""
+        },
+        {
+          "name": "宋锦儒",
+          "gender": ""
+        },
+        {
+          "name": "郭沣",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1401": {
+      "members": [
+        {
+          "name": "王秉杭",
+          "gender": ""
+        },
+        {
+          "name": "乐星宇",
+          "gender": ""
+        },
+        {
+          "name": "戴久棋",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1902": {
+      "members": [
+        {
+          "name": "李鑫",
+          "gender": ""
+        },
+        {
+          "name": "王子石",
+          "gender": ""
+        },
+        {
+          "name": "郭梓洋",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1109": {
+      "members": [
+        {
+          "name": "张益晟",
+          "gender": ""
+        },
+        {
+          "name": "杨立伟",
+          "gender": ""
+        },
+        {
+          "name": "邱恺铭",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0801": {
+      "members": [
+        {
+          "name": "王诚俊",
+          "gender": ""
+        },
+        {
+          "name": "周子尧",
+          "gender": ""
+        },
+        {
+          "name": "王迦毅",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1902": {
+      "members": [
+        {
+          "name": "林子豪",
+          "gender": ""
+        },
+        {
+          "name": "余天羽",
+          "gender": ""
+        },
+        {
+          "name": "王彬丞",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0504": {
+      "members": [
+        {
+          "name": "杨天鹏",
+          "gender": ""
+        },
+        {
+          "name": "张航耀",
+          "gender": ""
+        },
+        {
+          "name": "习逸晗",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1904": {
+      "members": [
+        {
+          "name": "龚锦勋",
+          "gender": ""
+        },
+        {
+          "name": "李博琛",
+          "gender": ""
+        },
+        {
+          "name": "徐宏烯",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0502": {
+      "members": [
+        {
+          "name": "周若辰",
+          "gender": ""
+        },
+        {
+          "name": "刘亦乐",
+          "gender": ""
+        },
+        {
+          "name": "王玺荣",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0606": {
+      "members": [
+        {
+          "name": "李冠辰",
+          "gender": ""
+        },
+        {
+          "name": "范成",
+          "gender": ""
+        },
+        {
+          "name": "李响",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0202": {
+      "members": [
+        {
+          "name": "王羽婷",
+          "gender": ""
+        },
+        {
+          "name": "朱峰",
+          "gender": ""
+        },
+        {
+          "name": "杜沛键",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0608": {
+      "members": [
+        {
+          "name": "刘鹏飞",
+          "gender": ""
+        },
+        {
+          "name": "吴子涵",
+          "gender": ""
+        },
+        {
+          "name": "申东祐",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1608": {
+      "members": [
+        {
+          "name": "谢东骏",
+          "gender": ""
+        },
+        {
+          "name": "吴凡雨",
+          "gender": ""
+        },
+        {
+          "name": "刘璟轩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0109": {
+      "members": [
+        {
+          "name": "潘宏轩",
+          "gender": ""
+        },
+        {
+          "name": "马平川",
+          "gender": ""
+        },
+        {
+          "name": "陈佳润",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0709": {
+      "members": [
+        {
+          "name": "王续烨",
+          "gender": ""
+        },
+        {
+          "name": "张城玮",
+          "gender": ""
+        },
+        {
+          "name": "林家铭",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0907": {
+      "members": [
+        {
+          "name": "李王城",
+          "gender": ""
+        },
+        {
+          "name": "董斯涵",
+          "gender": ""
+        },
+        {
+          "name": "胡文锦",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1501": {
+      "members": [
+        {
+          "name": "郭天翊",
+          "gender": ""
+        },
+        {
+          "name": "龚子昂",
+          "gender": ""
+        },
+        {
+          "name": "陈信允",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1809": {
+      "members": [
+        {
+          "name": "方亦晨",
+          "gender": ""
+        },
+        {
+          "name": "林宸",
+          "gender": ""
+        },
+        {
+          "name": "陈儒恒",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1701": {
+      "members": [
+        {
+          "name": "杨潇",
+          "gender": ""
+        },
+        {
+          "name": "胥啸虎",
+          "gender": ""
+        },
+        {
+          "name": "王思邈",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1407": {
+      "members": [
+        {
+          "name": "周陈睿",
+          "gender": ""
+        },
+        {
+          "name": "许多",
+          "gender": ""
+        },
+        {
+          "name": "陈子墨",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1108": {
+      "members": [
+        {
+          "name": "施陈豪",
+          "gender": ""
+        },
+        {
+          "name": "张锦程",
+          "gender": ""
+        },
+        {
+          "name": "吴童",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1001": {
+      "members": [
+        {
+          "name": "徐晨轩",
+          "gender": ""
+        },
+        {
+          "name": "庄韩",
+          "gender": ""
+        },
+        {
+          "name": "范传煜",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1910": {
+      "members": [
+        {
+          "name": "许智彬",
+          "gender": ""
+        },
+        {
+          "name": "潘毅恒",
+          "gender": ""
+        },
+        {
+          "name": "杨浩琨",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1805": {
+      "members": [
+        {
+          "name": "王烁云",
+          "gender": ""
+        },
+        {
+          "name": "徐烨辉",
+          "gender": ""
+        },
+        {
+          "name": "陆韦陶",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1102": {
+      "members": [
+        {
+          "name": "陶俊羽",
+          "gender": ""
+        },
+        {
+          "name": "于宝翔",
+          "gender": ""
+        },
+        {
+          "name": "石增斌",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0710": {
+      "members": [
+        {
+          "name": "张景杰",
+          "gender": ""
+        },
+        {
+          "name": "王彬",
+          "gender": ""
+        },
+        {
+          "name": "方凯新",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1401": {
+      "members": [
+        {
+          "name": "黄哲轩",
+          "gender": ""
+        },
+        {
+          "name": "王鹏超",
+          "gender": ""
+        },
+        {
+          "name": "李林",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1005": {
+      "members": [
+        {
+          "name": "吴瑞祺",
+          "gender": ""
+        },
+        {
+          "name": "张睿宸",
+          "gender": ""
+        },
+        {
+          "name": "李若兮",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0510": {
+      "members": [
+        {
+          "name": "杨展途",
+          "gender": ""
+        },
+        {
+          "name": "吴毓宗",
+          "gender": ""
+        },
+        {
+          "name": "张渝林",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1604": {
+      "members": [
+        {
+          "name": "赵思远",
+          "gender": ""
+        },
+        {
+          "name": "张东五",
+          "gender": ""
+        },
+        {
+          "name": "韩思远",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1602": {
+      "members": [
+        {
+          "name": "胡淞锦",
+          "gender": ""
+        },
+        {
+          "name": "陈子谦",
+          "gender": ""
+        },
+        {
+          "name": "房俊哲",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0203": {
+      "members": [
+        {
+          "name": "董柯演",
+          "gender": ""
+        },
+        {
+          "name": "张博超",
+          "gender": ""
+        },
+        {
+          "name": "黄启轩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0609": {
+      "members": [
+        {
+          "name": "董朔",
+          "gender": ""
+        },
+        {
+          "name": "陈叶铭",
+          "gender": ""
+        },
+        {
+          "name": "高杰铭",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C0401": {
+      "members": [
+        {
+          "name": "王昕博",
+          "gender": ""
+        },
+        {
+          "name": "袁子杰",
+          "gender": ""
+        },
+        {
+          "name": "王释",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0909": {
+      "members": [
+        {
+          "name": "戎昱",
+          "gender": ""
+        },
+        {
+          "name": "沈宇科",
+          "gender": ""
+        },
+        {
+          "name": "李文轩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0704": {
+      "members": [
+        {
+          "name": "王泽语",
+          "gender": ""
+        },
+        {
+          "name": "刘彧辰",
+          "gender": ""
+        },
+        {
+          "name": "王舟扬",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0501": {
+      "members": [
+        {
+          "name": "邓双南",
+          "gender": ""
+        },
+        {
+          "name": "郑梓健",
+          "gender": ""
+        },
+        {
+          "name": "刘宗鑫",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1802": {
+      "members": [
+        {
+          "name": "卢逸衡",
+          "gender": ""
+        },
+        {
+          "name": "李京洲",
+          "gender": ""
+        },
+        {
+          "name": "张天一",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0210": {
+      "members": [
+        {
+          "name": "肖振扬",
+          "gender": ""
+        },
+        {
+          "name": "陈思宏",
+          "gender": ""
+        },
+        {
+          "name": "龚启帆",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1302": {
+      "members": [
+        {
+          "name": "邢瑞林",
+          "gender": ""
+        },
+        {
+          "name": "李奕澎",
+          "gender": ""
+        },
+        {
+          "name": "缪宸瀚",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0809": {
+      "members": [
+        {
+          "name": "周天昊",
+          "gender": ""
+        },
+        {
+          "name": "钟瑶萍",
+          "gender": ""
+        },
+        {
+          "name": "李俊毅",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1503": {
+      "members": [
+        {
+          "name": "高雨轩",
+          "gender": ""
+        },
+        {
+          "name": "郑皓文",
+          "gender": ""
+        },
+        {
+          "name": "许晋铜",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1610": {
+      "members": [
+        {
+          "name": "国林泉",
+          "gender": ""
+        },
+        {
+          "name": "潘涵",
+          "gender": ""
+        },
+        {
+          "name": "董瑞洋",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1006": {
+      "members": [
+        {
+          "name": "王亚飞",
+          "gender": ""
+        },
+        {
+          "name": "钱智昊",
+          "gender": ""
+        },
+        {
+          "name": "尹瑞阳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1806": {
+      "members": [
+        {
+          "name": "高偲宸",
+          "gender": ""
+        },
+        {
+          "name": "陈梓慠",
+          "gender": ""
+        },
+        {
+          "name": "王逸轩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1201": {
+      "members": [
+        {
+          "name": "董杰",
+          "gender": ""
+        },
+        {
+          "name": "禚文博",
+          "gender": ""
+        },
+        {
+          "name": "兰智骁",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1309": {
+      "members": [
+        {
+          "name": "房子珈",
+          "gender": ""
+        },
+        {
+          "name": "孙奕豪",
+          "gender": ""
+        },
+        {
+          "name": "晏艺桓",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1307": {
+      "members": [
+        {
+          "name": "罗靖宇",
+          "gender": ""
+        },
+        {
+          "name": "张钰晨",
+          "gender": ""
+        },
+        {
+          "name": "俞越",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1801": {
+      "members": [
+        {
+          "name": "法童",
+          "gender": ""
+        },
+        {
+          "name": "杨涵宇",
+          "gender": ""
+        },
+        {
+          "name": "钟佳伦",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1905": {
+      "members": [
+        {
+          "name": "徐章涵",
+          "gender": ""
+        },
+        {
+          "name": "赵俊涵",
+          "gender": ""
+        },
+        {
+          "name": "胡秉善",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0201": {
+      "members": [
+        {
+          "name": "欧阳曹容",
+          "gender": ""
+        },
+        {
+          "name": "刘沐颉",
+          "gender": ""
+        },
+        {
+          "name": "佘欣颐",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1709": {
+      "members": [
+        {
+          "name": "孙莫然",
+          "gender": ""
+        },
+        {
+          "name": "谭力",
+          "gender": ""
+        },
+        {
+          "name": "薛文韬",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1502": {
+      "members": [
+        {
+          "name": "周启凡",
+          "gender": ""
+        },
+        {
+          "name": "魏子何",
+          "gender": ""
+        },
+        {
+          "name": "顾凌晗",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1001": {
+      "members": [
+        {
+          "name": "郭奕聪",
+          "gender": ""
+        },
+        {
+          "name": "姬语阳",
+          "gender": ""
+        },
+        {
+          "name": "朱家骏",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C2001": {
+      "members": [
+        {
+          "name": "陈嘉译",
+          "gender": ""
+        },
+        {
+          "name": "吴谦",
+          "gender": ""
+        },
+        {
+          "name": "王源亿",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0701": {
+      "members": [
+        {
+          "name": "康善硕",
+          "gender": ""
+        },
+        {
+          "name": "古家骏",
+          "gender": ""
+        },
+        {
+          "name": "何禹东",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0104": {
+      "members": [
+        {
+          "name": "王马瑞",
+          "gender": ""
+        },
+        {
+          "name": "徐崇瑜",
+          "gender": ""
+        },
+        {
+          "name": "张昊然",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1903": {
+      "members": [
+        {
+          "name": "刘嘉恒",
+          "gender": ""
+        },
+        {
+          "name": "黄暄骜",
+          "gender": ""
+        },
+        {
+          "name": "刘铖",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0402": {
+      "members": [
+        {
+          "name": "俞卓群",
+          "gender": ""
+        },
+        {
+          "name": "Adam Tejasukmana",
+          "gender": ""
+        },
+        {
+          "name": "刘梓涵",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1603": {
+      "members": [
+        {
+          "name": "郭雨欣",
+          "gender": ""
+        },
+        {
+          "name": "李忆雯",
+          "gender": ""
+        },
+        {
+          "name": "王源鑫",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1006": {
+      "members": [
+        {
+          "name": "刘雨葳",
+          "gender": ""
+        },
+        {
+          "name": "林莫豪",
+          "gender": ""
+        },
+        {
+          "name": "王浩然",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0208": {
+      "members": [
+        {
+          "name": "李佳迪",
+          "gender": ""
+        },
+        {
+          "name": "郑艾平",
+          "gender": ""
+        },
+        {
+          "name": "程语墨",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1804": {
+      "members": [
+        {
+          "name": "许恩铎",
+          "gender": ""
+        },
+        {
+          "name": "朱培涵",
+          "gender": ""
+        },
+        {
+          "name": "荆文超",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0703": {
+      "members": [
+        {
+          "name": "张闰祺",
+          "gender": ""
+        },
+        {
+          "name": "孔维霄",
+          "gender": ""
+        },
+        {
+          "name": "申达",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0901": {
+      "members": [
+        {
+          "name": "张博汉",
+          "gender": ""
+        },
+        {
+          "name": "姜顺元",
+          "gender": ""
+        },
+        {
+          "name": "梅刚浩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0707": {
+      "members": [
+        {
+          "name": "蔡润钦",
+          "gender": ""
+        },
+        {
+          "name": "余昕烨",
+          "gender": ""
+        },
+        {
+          "name": "温则葆",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0503": {
+      "members": [
+        {
+          "name": "王瑞阳",
+          "gender": ""
+        },
+        {
+          "name": "吴天宇",
+          "gender": ""
+        },
+        {
+          "name": "陈华柯焱",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1503": {
+      "members": [
+        {
+          "name": "王浛丞",
+          "gender": ""
+        },
+        {
+          "name": "高华成",
+          "gender": ""
+        },
+        {
+          "name": "孙涵绅",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0808": {
+      "members": [
+        {
+          "name": "金涵博",
+          "gender": ""
+        },
+        {
+          "name": "俞天琦",
+          "gender": ""
+        },
+        {
+          "name": "吴昂泽",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1209": {
+      "members": [
+        {
+          "name": "刘俊祺",
+          "gender": ""
+        },
+        {
+          "name": "漆靖雨",
+          "gender": ""
+        },
+        {
+          "name": "王思哲",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0305": {
+      "members": [
+        {
+          "name": "杨子宸",
+          "gender": ""
+        },
+        {
+          "name": "胡墨",
+          "gender": ""
+        },
+        {
+          "name": "吴思辰",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1105": {
+      "members": [
+        {
+          "name": "吴镇桥",
+          "gender": ""
+        },
+        {
+          "name": "沈天佑",
+          "gender": ""
+        },
+        {
+          "name": "朱腾暄",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1708": {
+      "members": [
+        {
+          "name": "李鸣宇",
+          "gender": ""
+        },
+        {
+          "name": "孙博林",
+          "gender": ""
+        },
+        {
+          "name": "滕鎧泽",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0102": {
+      "members": [
+        {
+          "name": "陈聂",
+          "gender": ""
+        },
+        {
+          "name": "戴砚青",
+          "gender": ""
+        },
+        {
+          "name": "郑岩泽",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0301": {
+      "members": [
+        {
+          "name": "孙更欣",
+          "gender": ""
+        },
+        {
+          "name": "李玉庭",
+          "gender": ""
+        },
+        {
+          "name": "陈韵霖",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1504": {
+      "members": [
+        {
+          "name": "常钦保",
+          "gender": ""
+        },
+        {
+          "name": "倪亚伦",
+          "gender": ""
+        },
+        {
+          "name": "林梓沛",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1601": {
+      "members": [
+        {
+          "name": "刘泽远",
+          "gender": ""
+        },
+        {
+          "name": "张瑞铭",
+          "gender": ""
+        },
+        {
+          "name": "米华哲",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1506": {
+      "members": [
+        {
+          "name": "魏晟伦",
+          "gender": ""
+        },
+        {
+          "name": "曾庆煌",
+          "gender": ""
+        },
+        {
+          "name": "林渝皓",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A2003": {
+      "members": [
+        {
+          "name": "张芷陌",
+          "gender": ""
+        },
+        {
+          "name": "康宇晴",
+          "gender": ""
+        },
+        {
+          "name": "许琬儿",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0909": {
+      "members": [
+        {
+          "name": "董雨润",
+          "gender": ""
+        },
+        {
+          "name": "李澎瑞",
+          "gender": ""
+        },
+        {
+          "name": "邹广健",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0306": {
+      "members": [
+        {
+          "name": "常铭",
+          "gender": ""
+        },
+        {
+          "name": "徐立",
+          "gender": ""
+        },
+        {
+          "name": "王振波",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C0701": {
+      "members": [
+        {
+          "name": "刘成宇",
+          "gender": ""
+        },
+        {
+          "name": "张煜田",
+          "gender": ""
+        },
+        {
+          "name": "洪翌铭",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1807": {
+      "members": [
+        {
+          "name": "宋昱轩",
+          "gender": ""
+        },
+        {
+          "name": "黄谢睿",
+          "gender": ""
+        },
+        {
+          "name": "高梓嘉",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0207": {
+      "members": [
+        {
+          "name": "洪宇帆",
+          "gender": ""
+        },
+        {
+          "name": "杨悦聪",
+          "gender": ""
+        },
+        {
+          "name": "吴昊城",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1907": {
+      "members": [
+        {
+          "name": "陈少鹏",
+          "gender": ""
+        },
+        {
+          "name": "张杰昊",
+          "gender": ""
+        },
+        {
+          "name": "吴瑞鑫",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1204": {
+      "members": [
+        {
+          "name": "王劲涵",
+          "gender": ""
+        },
+        {
+          "name": "胡皓宇",
+          "gender": ""
+        },
+        {
+          "name": "王乾悦",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0806": {
+      "members": [
+        {
+          "name": "曹永强",
+          "gender": ""
+        },
+        {
+          "name": "陈师贤",
+          "gender": ""
+        },
+        {
+          "name": "易子寒",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0804": {
+      "members": [
+        {
+          "name": "胡辰同",
+          "gender": ""
+        },
+        {
+          "name": "李牧远",
+          "gender": ""
+        },
+        {
+          "name": "林子涵",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C0301": {
+      "members": [
+        {
+          "name": "易天扬",
+          "gender": ""
+        },
+        {
+          "name": "黄怀瑾",
+          "gender": ""
+        },
+        {
+          "name": "谢天予",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0802": {
+      "members": [
+        {
+          "name": "姜昕宇",
+          "gender": ""
+        },
+        {
+          "name": "陈钊堃",
+          "gender": ""
+        },
+        {
+          "name": "王俊篪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0906": {
+      "members": [
+        {
+          "name": "赵勇哲",
+          "gender": ""
+        },
+        {
+          "name": "夏知齐",
+          "gender": ""
+        },
+        {
+          "name": "蔡相渔",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1003": {
+      "members": [
+        {
+          "name": "刘景毅",
+          "gender": ""
+        },
+        {
+          "name": "左智文",
+          "gender": ""
+        },
+        {
+          "name": "罗炎锦",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0609": {
+      "members": [
+        {
+          "name": "陈年澎",
+          "gender": ""
+        },
+        {
+          "name": "毛睿",
+          "gender": ""
+        },
+        {
+          "name": "姬冠成",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0303": {
+      "members": [
+        {
+          "name": "唐德睿",
+          "gender": ""
+        },
+        {
+          "name": "毛胜超",
+          "gender": ""
+        },
+        {
+          "name": "石津豪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1408": {
+      "members": [
+        {
+          "name": "魏天佑",
+          "gender": ""
+        },
+        {
+          "name": "杨智凯",
+          "gender": ""
+        },
+        {
+          "name": "边上策",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1409": {
+      "members": [
+        {
+          "name": "陈彬钰",
+          "gender": ""
+        },
+        {
+          "name": "吕清睿",
+          "gender": ""
+        },
+        {
+          "name": "苗卫舟",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C0101": {
+      "members": [
+        {
+          "name": "王煜文",
+          "gender": ""
+        },
+        {
+          "name": "郑策",
+          "gender": ""
+        },
+        {
+          "name": "孙嘉琦",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0806": {
+      "members": [
+        {
+          "name": "陈弈帆",
+          "gender": ""
+        },
+        {
+          "name": "钱曼怡",
+          "gender": ""
+        },
+        {
+          "name": "杨梓汶",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1609": {
+      "members": [
+        {
+          "name": "吴子健",
+          "gender": ""
+        },
+        {
+          "name": "朱芝毅",
+          "gender": ""
+        },
+        {
+          "name": "李彤洲",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0908": {
+      "members": [
+        {
+          "name": "吴可泓",
+          "gender": ""
+        },
+        {
+          "name": "高威",
+          "gender": ""
+        },
+        {
+          "name": "薄闻乐",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0808": {
+      "members": [
+        {
+          "name": "林初凡",
+          "gender": ""
+        },
+        {
+          "name": "李宇廷",
+          "gender": ""
+        },
+        {
+          "name": "肖瑞松",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1406": {
+      "members": [
+        {
+          "name": "孙超逸",
+          "gender": ""
+        },
+        {
+          "name": "张力文",
+          "gender": ""
+        },
+        {
+          "name": "邓沣庭",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1805": {
+      "members": [
+        {
+          "name": "贾皓然",
+          "gender": ""
+        },
+        {
+          "name": "杜松煜",
+          "gender": ""
+        },
+        {
+          "name": "许靖",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0601": {
+      "members": [
+        {
+          "name": "木义豪",
+          "gender": ""
+        },
+        {
+          "name": "方熠鹏",
+          "gender": ""
+        },
+        {
+          "name": "尤悦",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1009": {
+      "members": [
+        {
+          "name": "范双学",
+          "gender": ""
+        },
+        {
+          "name": "甘承璞",
+          "gender": ""
+        },
+        {
+          "name": "窦万锦",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1205": {
+      "members": [
+        {
+          "name": "刘孟哲",
+          "gender": ""
+        },
+        {
+          "name": "刘腾俊",
+          "gender": ""
+        },
+        {
+          "name": "张宸宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1105": {
+      "members": [
+        {
+          "name": "刘天睿",
+          "gender": ""
+        },
+        {
+          "name": "孙允泽",
+          "gender": ""
+        },
+        {
+          "name": "王子熙",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1002": {
+      "members": [
+        {
+          "name": "廖洋",
+          "gender": ""
+        },
+        {
+          "name": "王宇涵",
+          "gender": ""
+        },
+        {
+          "name": "张卓然",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0509": {
+      "members": [
+        {
+          "name": "程徐赞",
+          "gender": ""
+        },
+        {
+          "name": "吴栩睿",
+          "gender": ""
+        },
+        {
+          "name": "闵安迪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1206": {
+      "members": [
+        {
+          "name": "洪怀博",
+          "gender": ""
+        },
+        {
+          "name": "陈奕玮",
+          "gender": ""
+        },
+        {
+          "name": "周佳暄",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0903": {
+      "members": [
+        {
+          "name": "陈周宇杰",
+          "gender": ""
+        },
+        {
+          "name": "纪熹桐",
+          "gender": ""
+        },
+        {
+          "name": "游理皓",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1203": {
+      "members": [
+        {
+          "name": "嵇永彬",
+          "gender": ""
+        },
+        {
+          "name": "丁海峰",
+          "gender": ""
+        },
+        {
+          "name": "汪天赐",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1504": {
+      "members": [
+        {
+          "name": "王飘飏",
+          "gender": ""
+        },
+        {
+          "name": "徐之恒",
+          "gender": ""
+        },
+        {
+          "name": "林铭超",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1803": {
+      "members": [
+        {
+          "name": "蔡琛晗",
+          "gender": ""
+        },
+        {
+          "name": "郑俊杰",
+          "gender": ""
+        },
+        {
+          "name": "严培天",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1010": {
+      "members": [
+        {
+          "name": "朱潇庸",
+          "gender": ""
+        },
+        {
+          "name": "陈梵",
+          "gender": ""
+        },
+        {
+          "name": "张浩翔",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1706": {
+      "members": [
+        {
+          "name": "梁凯",
+          "gender": ""
+        },
+        {
+          "name": "崔文水",
+          "gender": ""
+        },
+        {
+          "name": "吴瑞阳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0204": {
+      "members": [
+        {
+          "name": "王瀚宇",
+          "gender": ""
+        },
+        {
+          "name": "闵梓轩",
+          "gender": ""
+        },
+        {
+          "name": "王涵瑜",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0108": {
+      "members": [
+        {
+          "name": "黄齐",
+          "gender": ""
+        },
+        {
+          "name": "佘亦纲",
+          "gender": ""
+        },
+        {
+          "name": "杨心宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1702": {
+      "members": [
+        {
+          "name": "霍一博",
+          "gender": ""
+        },
+        {
+          "name": "于千智",
+          "gender": ""
+        },
+        {
+          "name": "贺正阳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0704": {
+      "members": [
+        {
+          "name": "杨皓月",
+          "gender": ""
+        },
+        {
+          "name": "王祾祯",
+          "gender": ""
+        },
+        {
+          "name": "钟智勇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0709": {
+      "members": [
+        {
+          "name": "王少白",
+          "gender": ""
+        },
+        {
+          "name": "袁子涵",
+          "gender": ""
+        },
+        {
+          "name": "龚弘毅",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1201": {
+      "members": [
+        {
+          "name": "张添寓",
+          "gender": ""
+        },
+        {
+          "name": "张恒图",
+          "gender": ""
+        },
+        {
+          "name": "陈珺",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0505": {
+      "members": [
+        {
+          "name": "臧业乾",
+          "gender": ""
+        },
+        {
+          "name": "蔡宜宸",
+          "gender": ""
+        },
+        {
+          "name": "刘书扬",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0510": {
+      "members": [
+        {
+          "name": "赵泽垒",
+          "gender": ""
+        },
+        {
+          "name": "伍仪鉴",
+          "gender": ""
+        },
+        {
+          "name": "蒋佳宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0803": {
+      "members": [
+        {
+          "name": "刘俊辉",
+          "gender": ""
+        },
+        {
+          "name": "黎彧",
+          "gender": ""
+        },
+        {
+          "name": "谷骋宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0705": {
+      "members": [
+        {
+          "name": "叶林奥格",
+          "gender": ""
+        },
+        {
+          "name": "陈思彤",
+          "gender": ""
+        },
+        {
+          "name": "黄子博",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1604": {
+      "members": [
+        {
+          "name": "殷家浩",
+          "gender": ""
+        },
+        {
+          "name": "王松蒲",
+          "gender": ""
+        },
+        {
+          "name": "刘浩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1310": {
+      "members": [
+        {
+          "name": "戴正宇",
+          "gender": ""
+        },
+        {
+          "name": "李振梁",
+          "gender": ""
+        },
+        {
+          "name": "余行健",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1510": {
+      "members": [
+        {
+          "name": "刘怡乐",
+          "gender": ""
+        },
+        {
+          "name": "王奕昕",
+          "gender": ""
+        },
+        {
+          "name": "夏健翔",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1709": {
+      "members": [
+        {
+          "name": "叶韫韩",
+          "gender": ""
+        },
+        {
+          "name": "肖放",
+          "gender": ""
+        },
+        {
+          "name": "谭意铭",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1609": {
+      "members": [
+        {
+          "name": "杨一鸣",
+          "gender": ""
+        },
+        {
+          "name": "刘子恒",
+          "gender": ""
+        },
+        {
+          "name": "苗挺",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0506": {
+      "members": [
+        {
+          "name": "王宇勤",
+          "gender": ""
+        },
+        {
+          "name": "龚宗昊",
+          "gender": ""
+        },
+        {
+          "name": "谈恩泽",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1608": {
+      "members": [
+        {
+          "name": "田旃",
+          "gender": ""
+        },
+        {
+          "name": "蔡思博",
+          "gender": ""
+        },
+        {
+          "name": "温智杰",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1706": {
+      "members": [
+        {
+          "name": "陈俊睿",
+          "gender": ""
+        },
+        {
+          "name": "李鑫皓",
+          "gender": ""
+        },
+        {
+          "name": "冯子诚",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1410": {
+      "members": [
+        {
+          "name": "李泽昊",
+          "gender": ""
+        },
+        {
+          "name": "何瑾昊",
+          "gender": ""
+        },
+        {
+          "name": "孟回",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0605": {
+      "members": [
+        {
+          "name": "陈乾",
+          "gender": ""
+        },
+        {
+          "name": "邹凯翔",
+          "gender": ""
+        },
+        {
+          "name": "张研博",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0701": {
+      "members": [
+        {
+          "name": "李欣悦",
+          "gender": ""
+        },
+        {
+          "name": "杨淮楠",
+          "gender": ""
+        },
+        {
+          "name": "韩宇乐",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1909": {
+      "members": [
+        {
+          "name": "李泽润",
+          "gender": ""
+        },
+        {
+          "name": "万昊",
+          "gender": ""
+        },
+        {
+          "name": "徐冠熙",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1310": {
+      "members": [
+        {
+          "name": "王俊皓",
+          "gender": ""
+        },
+        {
+          "name": "郑向阳",
+          "gender": ""
+        },
+        {
+          "name": "任方韬",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1108": {
+      "members": [
+        {
+          "name": "罗琨",
+          "gender": ""
+        },
+        {
+          "name": "欧阳嘉骏",
+          "gender": ""
+        },
+        {
+          "name": "罗子皓",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0409": {
+      "members": [
+        {
+          "name": "刘宇轩",
+          "gender": ""
+        },
+        {
+          "name": "刘和泰",
+          "gender": ""
+        },
+        {
+          "name": "陈思远",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0407": {
+      "members": [
+        {
+          "name": "刘承明",
+          "gender": ""
+        },
+        {
+          "name": "杨发通",
+          "gender": ""
+        },
+        {
+          "name": "倪锋",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1701": {
+      "members": [
+        {
+          "name": "同舒泽",
+          "gender": ""
+        },
+        {
+          "name": "黄明海",
+          "gender": ""
+        },
+        {
+          "name": "郭子锋",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0605": {
+      "members": [
+        {
+          "name": "周塬森",
+          "gender": ""
+        },
+        {
+          "name": "蒋陈阳松",
+          "gender": ""
+        },
+        {
+          "name": "王嘉浩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0503": {
+      "members": [
+        {
+          "name": "吕东阳",
+          "gender": ""
+        },
+        {
+          "name": "赵聪",
+          "gender": ""
+        },
+        {
+          "name": "黄雪锋",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0903": {
+      "members": [
+        {
+          "name": "王子超",
+          "gender": ""
+        },
+        {
+          "name": "李乃浩",
+          "gender": ""
+        },
+        {
+          "name": "冯子健",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1502": {
+      "members": [
+        {
+          "name": "曾芑润",
+          "gender": ""
+        },
+        {
+          "name": "戴骏腾",
+          "gender": ""
+        },
+        {
+          "name": "宋壕杰",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B2005": {
+      "members": [
+        {
+          "name": "赵翰韬",
+          "gender": ""
+        },
+        {
+          "name": "王泽豪",
+          "gender": ""
+        },
+        {
+          "name": "黄博翼",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1407": {
+      "members": [
+        {
+          "name": "张天伦",
+          "gender": ""
+        },
+        {
+          "name": "尹子睿",
+          "gender": ""
+        },
+        {
+          "name": "雷宇浩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1509": {
+      "members": [
+        {
+          "name": "何广一",
+          "gender": ""
+        },
+        {
+          "name": "罗鸿飞",
+          "gender": ""
+        },
+        {
+          "name": "郭一凡",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0604": {
+      "members": [
+        {
+          "name": "刘屹鸥",
+          "gender": ""
+        },
+        {
+          "name": "周易",
+          "gender": ""
+        },
+        {
+          "name": "陈俊彬",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0508": {
+      "members": [
+        {
+          "name": "赵祺",
+          "gender": ""
+        },
+        {
+          "name": "盛宇辉",
+          "gender": ""
+        },
+        {
+          "name": "张恒瑞",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0904": {
+      "members": [
+        {
+          "name": "张雪松",
+          "gender": ""
+        },
+        {
+          "name": "颜硕建",
+          "gender": ""
+        },
+        {
+          "name": "谢尚哲",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0602": {
+      "members": [
+        {
+          "name": "张祖翊",
+          "gender": ""
+        },
+        {
+          "name": "姜凡",
+          "gender": ""
+        },
+        {
+          "name": "何毅",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0307": {
+      "members": [
+        {
+          "name": "厉东霖",
+          "gender": ""
+        },
+        {
+          "name": "李锐",
+          "gender": ""
+        },
+        {
+          "name": "吕金霖",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0810": {
+      "members": [
+        {
+          "name": "陈碧晖",
+          "gender": ""
+        },
+        {
+          "name": "徐洋",
+          "gender": ""
+        },
+        {
+          "name": "钟秋乐",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1306": {
+      "members": [
+        {
+          "name": "饶瀚宸",
+          "gender": ""
+        },
+        {
+          "name": "张殷豪",
+          "gender": ""
+        },
+        {
+          "name": "吴天轶",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1606": {
+      "members": [
+        {
+          "name": "魏尧选",
+          "gender": ""
+        },
+        {
+          "name": "杨家斌",
+          "gender": ""
+        },
+        {
+          "name": "戴昕宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0410": {
+      "members": [
+        {
+          "name": "李明泽",
+          "gender": ""
+        },
+        {
+          "name": "齐思远",
+          "gender": ""
+        },
+        {
+          "name": "郝韵",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0708": {
+      "members": [
+        {
+          "name": "项俊杰",
+          "gender": ""
+        },
+        {
+          "name": "冯靖轩",
+          "gender": ""
+        },
+        {
+          "name": "章一沛",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0807": {
+      "members": [
+        {
+          "name": "刘尉然",
+          "gender": ""
+        },
+        {
+          "name": "李羿龙",
+          "gender": ""
+        },
+        {
+          "name": "常梓良",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1806": {
+      "members": [
+        {
+          "name": "朱靖祥",
+          "gender": ""
+        },
+        {
+          "name": "王浩翔",
+          "gender": ""
+        },
+        {
+          "name": "张鑫晖",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1305": {
+      "members": [
+        {
+          "name": "董万里",
+          "gender": ""
+        },
+        {
+          "name": "刘珺哲",
+          "gender": ""
+        },
+        {
+          "name": "赵泓博",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1603": {
+      "members": [
+        {
+          "name": "何闻硕",
+          "gender": ""
+        },
+        {
+          "name": "郑奕杰",
+          "gender": ""
+        },
+        {
+          "name": "白景仁",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1001": {
+      "members": [
+        {
+          "name": "陈煜晗",
+          "gender": ""
+        },
+        {
+          "name": "姚燕文",
+          "gender": ""
+        },
+        {
+          "name": "陈思源",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0505": {
+      "members": [
+        {
+          "name": "贺雪杭",
+          "gender": ""
+        },
+        {
+          "name": "余杰",
+          "gender": ""
+        },
+        {
+          "name": "刘洋慧",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B2004": {
+      "members": [
+        {
+          "name": "苏雨硕",
+          "gender": ""
+        },
+        {
+          "name": "陈明德",
+          "gender": ""
+        },
+        {
+          "name": "杨博文",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A2010": {
+      "members": [
+        {
+          "name": "王起东",
+          "gender": ""
+        },
+        {
+          "name": "刘向奥",
+          "gender": ""
+        },
+        {
+          "name": "唐一弘",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0607": {
+      "members": [
+        {
+          "name": "王渝迪",
+          "gender": ""
+        },
+        {
+          "name": "康兴锐",
+          "gender": ""
+        },
+        {
+          "name": "王耀辉",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1901": {
+      "members": [
+        {
+          "name": "朱克儒",
+          "gender": ""
+        },
+        {
+          "name": "李致宁",
+          "gender": ""
+        },
+        {
+          "name": "卢嘉洋",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0507": {
+      "members": [
+        {
+          "name": "曾铭坤",
+          "gender": ""
+        },
+        {
+          "name": "颜荣琛",
+          "gender": ""
+        },
+        {
+          "name": "吴一凡",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0801": {
+      "members": [
+        {
+          "name": "刘震",
+          "gender": ""
+        },
+        {
+          "name": "戈晟年",
+          "gender": ""
+        },
+        {
+          "name": "王金洋",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0408": {
+      "members": [
+        {
+          "name": "晁荣卫",
+          "gender": ""
+        },
+        {
+          "name": "林昱达",
+          "gender": ""
+        },
+        {
+          "name": "何铭昊",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0509": {
+      "members": [
+        {
+          "name": "马王丰",
+          "gender": ""
+        },
+        {
+          "name": "赵俊儒",
+          "gender": ""
+        },
+        {
+          "name": "郭子圣",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0804": {
+      "members": [
+        {
+          "name": "袁尤安",
+          "gender": ""
+        },
+        {
+          "name": "肖王斌",
+          "gender": ""
+        },
+        {
+          "name": "王常隆",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1810": {
+      "members": [
+        {
+          "name": "肖明阳",
+          "gender": ""
+        },
+        {
+          "name": "郭鑫",
+          "gender": ""
+        },
+        {
+          "name": "胡家兴",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1507": {
+      "members": [
+        {
+          "name": "王永刚",
+          "gender": ""
+        },
+        {
+          "name": "陈泽玮",
+          "gender": ""
+        },
+        {
+          "name": "贺鹏飞",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1107": {
+      "members": [
+        {
+          "name": "高玉柱",
+          "gender": ""
+        },
+        {
+          "name": "宋浩然",
+          "gender": ""
+        },
+        {
+          "name": "陈砚行",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0905": {
+      "members": [
+        {
+          "name": "胡一鸣",
+          "gender": ""
+        },
+        {
+          "name": "叶双强",
+          "gender": ""
+        },
+        {
+          "name": "张杨晨昱",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0703": {
+      "members": [
+        {
+          "name": "朱冠霖",
+          "gender": ""
+        },
+        {
+          "name": "陈柳",
+          "gender": ""
+        },
+        {
+          "name": "黄志腾",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1205": {
+      "members": [
+        {
+          "name": "杜昊楠",
+          "gender": ""
+        },
+        {
+          "name": "张绍宸",
+          "gender": ""
+        },
+        {
+          "name": "夏从耀",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1206": {
+      "members": [
+        {
+          "name": "刘家福",
+          "gender": ""
+        },
+        {
+          "name": "叶潮辉",
+          "gender": ""
+        },
+        {
+          "name": "刘俊豪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1401": {
+      "members": [
+        {
+          "name": "汤海峰",
+          "gender": ""
+        },
+        {
+          "name": "黎朔鸣",
+          "gender": ""
+        },
+        {
+          "name": "杨扬骁",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1708": {
+      "members": [
+        {
+          "name": "鞠学深",
+          "gender": ""
+        },
+        {
+          "name": "李雨隆",
+          "gender": ""
+        },
+        {
+          "name": "刘勋",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1110": {
+      "members": [
+        {
+          "name": "范继青",
+          "gender": ""
+        },
+        {
+          "name": "丁鹏宇",
+          "gender": ""
+        },
+        {
+          "name": "胡泽宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1104": {
+      "members": [
+        {
+          "name": "李睿佳",
+          "gender": ""
+        },
+        {
+          "name": "覃业明",
+          "gender": ""
+        },
+        {
+          "name": "魏思远",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1101": {
+      "members": [
+        {
+          "name": "汪文健",
+          "gender": ""
+        },
+        {
+          "name": "韩琪霖",
+          "gender": ""
+        },
+        {
+          "name": "夏君哲",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0603": {
+      "members": [
+        {
+          "name": "叶文佑",
+          "gender": ""
+        },
+        {
+          "name": "张舜文",
+          "gender": ""
+        },
+        {
+          "name": "王语竹",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1705": {
+      "members": [
+        {
+          "name": "王熠辉",
+          "gender": ""
+        },
+        {
+          "name": "程云哲",
+          "gender": ""
+        },
+        {
+          "name": "张麒麟",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1507": {
+      "members": [
+        {
+          "name": "高翔",
+          "gender": ""
+        },
+        {
+          "name": "火天宝",
+          "gender": ""
+        },
+        {
+          "name": "王晨庆",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1305": {
+      "members": [
+        {
+          "name": "邬昊辰",
+          "gender": ""
+        },
+        {
+          "name": "凌小博",
+          "gender": ""
+        },
+        {
+          "name": "田润安",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1707": {
+      "members": [
+        {
+          "name": "Akhmet Issa",
+          "gender": ""
+        },
+        {
+          "name": "Owen Sidarta",
+          "gender": ""
+        },
+        {
+          "name": "Christivan Komah",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0807": {
+      "members": [
+        {
+          "name": "虞程喆",
+          "gender": ""
+        },
+        {
+          "name": "万文浩",
+          "gender": ""
+        },
+        {
+          "name": "徐敬硕",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1506": {
+      "members": [
+        {
+          "name": "云天易",
+          "gender": ""
+        },
+        {
+          "name": "陈鑫睿",
+          "gender": ""
+        },
+        {
+          "name": "李沐阳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1106": {
+      "members": [
+        {
+          "name": "许俊泓",
+          "gender": ""
+        },
+        {
+          "name": "张嘉鹏",
+          "gender": ""
+        },
+        {
+          "name": "赖德文",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1207": {
+      "members": [
+        {
+          "name": "魏子尧",
+          "gender": ""
+        },
+        {
+          "name": "万梓宸",
+          "gender": ""
+        },
+        {
+          "name": "刘骐铭",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1303": {
+      "members": [
+        {
+          "name": "王荟斐",
+          "gender": ""
+        },
+        {
+          "name": "梁展宇",
+          "gender": ""
+        },
+        {
+          "name": "邹瀚泓",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1102": {
+      "members": [
+        {
+          "name": "陈思潮",
+          "gender": ""
+        },
+        {
+          "name": "范俊廷",
+          "gender": ""
+        },
+        {
+          "name": "谢雨轩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0902": {
+      "members": [
+        {
+          "name": "朱宇超",
+          "gender": ""
+        },
+        {
+          "name": "詹智杰",
+          "gender": ""
+        },
+        {
+          "name": "宋国欣",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1204": {
+      "members": [
+        {
+          "name": "严枫",
+          "gender": ""
+        },
+        {
+          "name": "胡文劼",
+          "gender": ""
+        },
+        {
+          "name": "海宇鹏",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1409": {
+      "members": [
+        {
+          "name": "李超友",
+          "gender": ""
+        },
+        {
+          "name": "孟泽翰",
+          "gender": ""
+        },
+        {
+          "name": "邢正鑫",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0401": {
+      "members": [
+        {
+          "name": "王梓言",
+          "gender": ""
+        },
+        {
+          "name": "刘冠宇",
+          "gender": ""
+        },
+        {
+          "name": "武皓炀",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1004": {
+      "members": [
+        {
+          "name": "周宁辉",
+          "gender": ""
+        },
+        {
+          "name": "沈博",
+          "gender": ""
+        },
+        {
+          "name": "方虞杰",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0803": {
+      "members": [
+        {
+          "name": "廉昌业",
+          "gender": ""
+        },
+        {
+          "name": "陈安昕",
+          "gender": ""
+        },
+        {
+          "name": "郑天烁",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0603": {
+      "members": [
+        {
+          "name": "张威",
+          "gender": ""
+        },
+        {
+          "name": "顾心媛",
+          "gender": ""
+        },
+        {
+          "name": "黄尔嘉",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1607": {
+      "members": [
+        {
+          "name": "施星湛",
+          "gender": ""
+        },
+        {
+          "name": "赵恒达",
+          "gender": ""
+        },
+        {
+          "name": "郭子豪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1406": {
+      "members": [
+        {
+          "name": "王海涵",
+          "gender": ""
+        },
+        {
+          "name": "金昱丞",
+          "gender": ""
+        },
+        {
+          "name": "杨李",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1908": {
+      "members": [
+        {
+          "name": "徐振冯",
+          "gender": ""
+        },
+        {
+          "name": "奥小庆",
+          "gender": ""
+        },
+        {
+          "name": "金良昊",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1203": {
+      "members": [
+        {
+          "name": "邵然",
+          "gender": ""
+        },
+        {
+          "name": "谭炜烨",
+          "gender": ""
+        },
+        {
+          "name": "金泽楷",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1808": {
+      "members": [
+        {
+          "name": "苏刚劲",
+          "gender": ""
+        },
+        {
+          "name": "袁博",
+          "gender": ""
+        },
+        {
+          "name": "毕世杰",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1402": {
+      "members": [
+        {
+          "name": "王鑫",
+          "gender": ""
+        },
+        {
+          "name": "王泽浩",
+          "gender": ""
+        },
+        {
+          "name": "李若溪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1103": {
+      "members": [
+        {
+          "name": "王浩磊",
+          "gender": ""
+        },
+        {
+          "name": "余晨曦",
+          "gender": ""
+        },
+        {
+          "name": "江京航",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1404": {
+      "members": [
+        {
+          "name": "李济帆",
+          "gender": ""
+        },
+        {
+          "name": "李乔瑞",
+          "gender": ""
+        },
+        {
+          "name": "曲晟",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1509": {
+      "members": [
+        {
+          "name": "亢佳泰",
+          "gender": ""
+        },
+        {
+          "name": "王锦浩",
+          "gender": ""
+        },
+        {
+          "name": "陈俊宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1107": {
+      "members": [
+        {
+          "name": "林诗淇",
+          "gender": ""
+        },
+        {
+          "name": "王梓",
+          "gender": ""
+        },
+        {
+          "name": "高驰轩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1210": {
+      "members": [
+        {
+          "name": "邬博丞",
+          "gender": ""
+        },
+        {
+          "name": "徐伟航",
+          "gender": ""
+        },
+        {
+          "name": "赵想",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0602": {
+      "members": [
+        {
+          "name": "唐浩东",
+          "gender": ""
+        },
+        {
+          "name": "吴俊达",
+          "gender": ""
+        },
+        {
+          "name": "陈明阳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0501": {
+      "members": [
+        {
+          "name": "陈君豪",
+          "gender": ""
+        },
+        {
+          "name": "赵子腾",
+          "gender": ""
+        },
+        {
+          "name": "林煜超",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1106": {
+      "members": [
+        {
+          "name": "张智宇",
+          "gender": ""
+        },
+        {
+          "name": "李俊杰",
+          "gender": ""
+        },
+        {
+          "name": "凌杰",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1404": {
+      "members": [
+        {
+          "name": "叶志汉",
+          "gender": ""
+        },
+        {
+          "name": "王熠楠",
+          "gender": ""
+        },
+        {
+          "name": "金岸",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1508": {
+      "members": [
+        {
+          "name": "佟昕奇",
+          "gender": ""
+        },
+        {
+          "name": "陈熙睿",
+          "gender": ""
+        },
+        {
+          "name": "李泊瑾",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1606": {
+      "members": [
+        {
+          "name": "李泽东",
+          "gender": ""
+        },
+        {
+          "name": "徐子煊",
+          "gender": ""
+        },
+        {
+          "name": "张艺凡",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0406": {
+      "members": [
+        {
+          "name": "赵志程",
+          "gender": ""
+        },
+        {
+          "name": "王子阳",
+          "gender": ""
+        },
+        {
+          "name": "王畅",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1602": {
+      "members": [
+        {
+          "name": "张淇贺",
+          "gender": ""
+        },
+        {
+          "name": "刘志恒",
+          "gender": ""
+        },
+        {
+          "name": "彭健坤",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1405": {
+      "members": [
+        {
+          "name": "马哲涵",
+          "gender": ""
+        },
+        {
+          "name": "周天翊",
+          "gender": ""
+        },
+        {
+          "name": "杨洪斌",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A2009": {
+      "members": [
+        {
+          "name": "许圣坤",
+          "gender": ""
+        },
+        {
+          "name": "林琮皓",
+          "gender": ""
+        },
+        {
+          "name": "吴小鹏",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A2007": {
+      "members": [
+        {
+          "name": "崔吉轩",
+          "gender": ""
+        },
+        {
+          "name": "曾子涵",
+          "gender": ""
+        },
+        {
+          "name": "杨宇晨",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0902": {
+      "members": [
+        {
+          "name": "祝福",
+          "gender": ""
+        },
+        {
+          "name": "华夏琨",
+          "gender": ""
+        },
+        {
+          "name": "韩昊鑫",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0309": {
+      "members": [
+        {
+          "name": "尚志超",
+          "gender": ""
+        },
+        {
+          "name": "薛笑运",
+          "gender": ""
+        },
+        {
+          "name": "欧阳嘉隆",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1201": {
+      "members": [
+        {
+          "name": "沈瑞涵",
+          "gender": ""
+        },
+        {
+          "name": "黄思涵",
+          "gender": ""
+        },
+        {
+          "name": "劳帅钧",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B2002": {
+      "members": [
+        {
+          "name": "陈璐豫",
+          "gender": ""
+        },
+        {
+          "name": "何宇轩",
+          "gender": ""
+        },
+        {
+          "name": "郭宸豪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0901": {
+      "members": [
+        {
+          "name": "罗睿翔",
+          "gender": ""
+        },
+        {
+          "name": "是志涵",
+          "gender": ""
+        },
+        {
+          "name": "宋禹萱",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0508": {
+      "members": [
+        {
+          "name": "申壮壮",
+          "gender": ""
+        },
+        {
+          "name": "胡宇昊",
+          "gender": ""
+        },
+        {
+          "name": "吴雨凡",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0403": {
+      "members": [
+        {
+          "name": "刘晋源",
+          "gender": ""
+        },
+        {
+          "name": "耿天奇",
+          "gender": ""
+        },
+        {
+          "name": "孙书磊",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1303": {
+      "members": [
+        {
+          "name": "吴宇承",
+          "gender": ""
+        },
+        {
+          "name": "马骢恺",
+          "gender": ""
+        },
+        {
+          "name": "王敏",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1809": {
+      "members": [
+        {
+          "name": "杜文颢",
+          "gender": ""
+        },
+        {
+          "name": "尚磊",
+          "gender": ""
+        },
+        {
+          "name": "张俊博",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0810": {
+      "members": [
+        {
+          "name": "姜胜哲",
+          "gender": ""
+        },
+        {
+          "name": "钱许诺",
+          "gender": ""
+        },
+        {
+          "name": "马良",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A2008": {
+      "members": [
+        {
+          "name": "姜雪峰",
+          "gender": ""
+        },
+        {
+          "name": "曾昭淦",
+          "gender": ""
+        },
+        {
+          "name": "肖海新",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0404": {
+      "members": [
+        {
+          "name": "成伟业",
+          "gender": ""
+        },
+        {
+          "name": "李梓安",
+          "gender": ""
+        },
+        {
+          "name": "程博睿",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0809": {
+      "members": [
+        {
+          "name": "赵威翰",
+          "gender": ""
+        },
+        {
+          "name": "李明军",
+          "gender": ""
+        },
+        {
+          "name": "范硕凯",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0308": {
+      "members": [
+        {
+          "name": "薛继昊",
+          "gender": ""
+        },
+        {
+          "name": "罗翰昭",
+          "gender": ""
+        },
+        {
+          "name": "潘天晨",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1208": {
+      "members": [
+        {
+          "name": "苏锦翔",
+          "gender": ""
+        },
+        {
+          "name": "唐俊峰",
+          "gender": ""
+        },
+        {
+          "name": "许子由",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1307": {
+      "members": [
+        {
+          "name": "曾潼",
+          "gender": ""
+        },
+        {
+          "name": "周锦龙",
+          "gender": ""
+        },
+        {
+          "name": "潘琦谕",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B2006": {
+      "members": [
+        {
+          "name": "何旭",
+          "gender": ""
+        },
+        {
+          "name": "林辰旭",
+          "gender": ""
+        },
+        {
+          "name": "林钰博",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0504": {
+      "members": [
+        {
+          "name": "曾梓鸣",
+          "gender": ""
+        },
+        {
+          "name": "周子焜",
+          "gender": ""
+        },
+        {
+          "name": "和渝彬",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B2003": {
+      "members": [
+        {
+          "name": "高悦洋",
+          "gender": ""
+        },
+        {
+          "name": "刘宇宸",
+          "gender": ""
+        },
+        {
+          "name": "朱芳仪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1007": {
+      "members": [
+        {
+          "name": "张文曦",
+          "gender": ""
+        },
+        {
+          "name": "陈泽松",
+          "gender": ""
+        },
+        {
+          "name": "江明徽",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0310": {
+      "members": [
+        {
+          "name": "卓尔晟",
+          "gender": ""
+        },
+        {
+          "name": "聂天泽",
+          "gender": ""
+        },
+        {
+          "name": "何梓轩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1702": {
+      "members": [
+        {
+          "name": "何宇",
+          "gender": ""
+        },
+        {
+          "name": "刘浩然",
+          "gender": ""
+        },
+        {
+          "name": "侯云腾",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1103": {
+      "members": [
+        {
+          "name": "赵浩羽",
+          "gender": ""
+        },
+        {
+          "name": "蔡洵",
+          "gender": ""
+        },
+        {
+          "name": "涂随心",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1803": {
+      "members": [
+        {
+          "name": "Bat-yeruult Battsagaan",
+          "gender": ""
+        },
+        {
+          "name": "Byambajav Chinguun",
+          "gender": ""
+        },
+        {
+          "name": "Tamir Tseveen",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1308": {
+      "members": [
+        {
+          "name": "李仕哲",
+          "gender": ""
+        },
+        {
+          "name": "姚必顺",
+          "gender": ""
+        },
+        {
+          "name": "宋宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1101": {
+      "members": [
+        {
+          "name": "周文宇",
+          "gender": ""
+        },
+        {
+          "name": "吴鸿涛",
+          "gender": ""
+        },
+        {
+          "name": "张浩迟",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1510": {
+      "members": [
+        {
+          "name": "马欣欣",
+          "gender": ""
+        },
+        {
+          "name": "察蒙璐",
+          "gender": ""
+        },
+        {
+          "name": "奚浩鼎",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1907": {
+      "members": [
+        {
+          "name": "江楠",
+          "gender": ""
+        },
+        {
+          "name": "卢子涵",
+          "gender": ""
+        },
+        {
+          "name": "顾永康",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0908": {
+      "members": [
+        {
+          "name": "殷越",
+          "gender": ""
+        },
+        {
+          "name": "胡瑞雪",
+          "gender": ""
+        },
+        {
+          "name": "严琢雅",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1208": {
+      "members": [
+        {
+          "name": "贾祥杰",
+          "gender": ""
+        },
+        {
+          "name": "刘景辉",
+          "gender": ""
+        },
+        {
+          "name": "唐浩宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1306": {
+      "members": [
+        {
+          "name": "高旭",
+          "gender": ""
+        },
+        {
+          "name": "潘春承",
+          "gender": ""
+        },
+        {
+          "name": "李瑜",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1304": {
+      "members": [
+        {
+          "name": "刘弈廷",
+          "gender": ""
+        },
+        {
+          "name": "李瀚文",
+          "gender": ""
+        },
+        {
+          "name": "黄思惟",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1308": {
+      "members": [
+        {
+          "name": "孙文桓",
+          "gender": ""
+        },
+        {
+          "name": "何洪哲",
+          "gender": ""
+        },
+        {
+          "name": "王一博",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1909": {
+      "members": [
+        {
+          "name": "于皓",
+          "gender": ""
+        },
+        {
+          "name": "张晨昊",
+          "gender": ""
+        },
+        {
+          "name": "张季楠",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1202": {
+      "members": [
+        {
+          "name": "潘俊逸",
+          "gender": ""
+        },
+        {
+          "name": "赵腾飞",
+          "gender": ""
+        },
+        {
+          "name": "吴佳乐",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0604": {
+      "members": [
+        {
+          "name": "方昊哲",
+          "gender": ""
+        },
+        {
+          "name": "陈昂雄",
+          "gender": ""
+        },
+        {
+          "name": "苏力哲",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0405": {
+      "members": [
+        {
+          "name": "杨曜源",
+          "gender": ""
+        },
+        {
+          "name": "尚学",
+          "gender": ""
+        },
+        {
+          "name": "饶家豪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1704": {
+      "members": [
+        {
+          "name": "陈志康",
+          "gender": ""
+        },
+        {
+          "name": "刘家良",
+          "gender": ""
+        },
+        {
+          "name": "褚奕林",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1104": {
+      "members": [
+        {
+          "name": "张朔源",
+          "gender": ""
+        },
+        {
+          "name": "刘昊轩",
+          "gender": ""
+        },
+        {
+          "name": "雷桐",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0906": {
+      "members": [
+        {
+          "name": "安苏杭",
+          "gender": ""
+        },
+        {
+          "name": "赵星凯",
+          "gender": ""
+        },
+        {
+          "name": "陈小全",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0507": {
+      "members": [
+        {
+          "name": "曹京顺",
+          "gender": ""
+        },
+        {
+          "name": "朱子豪",
+          "gender": ""
+        },
+        {
+          "name": "钟萃君",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1605": {
+      "members": [
+        {
+          "name": "邓家宜",
+          "gender": ""
+        },
+        {
+          "name": "孟繁星",
+          "gender": ""
+        },
+        {
+          "name": "黄泓凯",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1301": {
+      "members": [
+        {
+          "name": "胡立",
+          "gender": ""
+        },
+        {
+          "name": "马澎飞",
+          "gender": ""
+        },
+        {
+          "name": "许添",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0802": {
+      "members": [
+        {
+          "name": "赵宏博",
+          "gender": ""
+        },
+        {
+          "name": "辜睿哲",
+          "gender": ""
+        },
+        {
+          "name": "薛家玺",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1810": {
+      "members": [
+        {
+          "name": "吴铠东",
+          "gender": ""
+        },
+        {
+          "name": "欧阳圣默",
+          "gender": ""
+        },
+        {
+          "name": "林宜民",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1505": {
+      "members": [
+        {
+          "name": "林亮宇",
+          "gender": ""
+        },
+        {
+          "name": "吴志广",
+          "gender": ""
+        },
+        {
+          "name": "谢汶峻",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1605": {
+      "members": [
+        {
+          "name": "吴鸿菊",
+          "gender": ""
+        },
+        {
+          "name": "王鹏",
+          "gender": ""
+        },
+        {
+          "name": "邢天宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1007": {
+      "members": [
+        {
+          "name": "胡瑞忠",
+          "gender": ""
+        },
+        {
+          "name": "袁佳怡",
+          "gender": ""
+        },
+        {
+          "name": "李劭珂",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1501": {
+      "members": [
+        {
+          "name": "林子杰",
+          "gender": ""
+        },
+        {
+          "name": "袁怡晨",
+          "gender": ""
+        },
+        {
+          "name": "黄思睿",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0706": {
+      "members": [
+        {
+          "name": "王模东",
+          "gender": ""
+        },
+        {
+          "name": "李文杰",
+          "gender": ""
+        },
+        {
+          "name": "林友能",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0502": {
+      "members": [
+        {
+          "name": "孙毅恒",
+          "gender": ""
+        },
+        {
+          "name": "黎睿涵",
+          "gender": ""
+        },
+        {
+          "name": "张翔硕",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1906": {
+      "members": [
+        {
+          "name": "岳墨涵",
+          "gender": ""
+        },
+        {
+          "name": "柳爱于",
+          "gender": ""
+        },
+        {
+          "name": "王玉彤",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0706": {
+      "members": [
+        {
+          "name": "柏远航",
+          "gender": ""
+        },
+        {
+          "name": "赵沨",
+          "gender": ""
+        },
+        {
+          "name": "潘俊廷",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1501": {
+      "members": [
+        {
+          "name": "叶学成",
+          "gender": ""
+        },
+        {
+          "name": "宁金鸣",
+          "gender": ""
+        },
+        {
+          "name": "杨凌宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1403": {
+      "members": [
+        {
+          "name": "王宜禾",
+          "gender": ""
+        },
+        {
+          "name": "王开谚",
+          "gender": ""
+        },
+        {
+          "name": "熊厚廣",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1008": {
+      "members": [
+        {
+          "name": "王杰",
+          "gender": ""
+        },
+        {
+          "name": "李宗骏",
+          "gender": ""
+        },
+        {
+          "name": "陈冠旭",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1808": {
+      "members": [
+        {
+          "name": "林敬翔",
+          "gender": ""
+        },
+        {
+          "name": "林靖康",
+          "gender": ""
+        },
+        {
+          "name": "陈锦豪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1301": {
+      "members": [
+        {
+          "name": "邓英超",
+          "gender": ""
+        },
+        {
+          "name": "姜昊冉",
+          "gender": ""
+        },
+        {
+          "name": "万世鑫",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0608": {
+      "members": [
+        {
+          "name": "聂启盛",
+          "gender": ""
+        },
+        {
+          "name": "单嘉诺",
+          "gender": ""
+        },
+        {
+          "name": "褚家宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1003": {
+      "members": [
+        {
+          "name": "赖剑峰",
+          "gender": ""
+        },
+        {
+          "name": "严嘉康",
+          "gender": ""
+        },
+        {
+          "name": "刘英祺",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0910": {
+      "members": [
+        {
+          "name": "赵博",
+          "gender": ""
+        },
+        {
+          "name": "彭志炜",
+          "gender": ""
+        },
+        {
+          "name": "胡言睿",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0907": {
+      "members": [
+        {
+          "name": "王奕洲",
+          "gender": ""
+        },
+        {
+          "name": "宋亚飞",
+          "gender": ""
+        },
+        {
+          "name": "蔡礼阳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0707": {
+      "members": [
+        {
+          "name": "熊鹏博",
+          "gender": ""
+        },
+        {
+          "name": "刘雅煊",
+          "gender": ""
+        },
+        {
+          "name": "伊卜布拉·图尔荪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1010": {
+      "members": [
+        {
+          "name": "杨凯贻",
+          "gender": ""
+        },
+        {
+          "name": "李松舜",
+          "gender": ""
+        },
+        {
+          "name": "牛浩宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1209": {
+      "members": [
+        {
+          "name": "冯澳垲",
+          "gender": ""
+        },
+        {
+          "name": "刘家正",
+          "gender": ""
+        },
+        {
+          "name": "潘榕煜",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B2001": {
+      "members": [
+        {
+          "name": "林天宇",
+          "gender": ""
+        },
+        {
+          "name": "张楠煌",
+          "gender": ""
+        },
+        {
+          "name": "姚祖涵",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0606": {
+      "members": [
+        {
+          "name": "余成鸣",
+          "gender": ""
+        },
+        {
+          "name": "徐吴朗",
+          "gender": ""
+        },
+        {
+          "name": "项思语",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0101": {
+      "members": [
+        {
+          "name": "柳晛",
+          "gender": ""
+        },
+        {
+          "name": "董哲仁",
+          "gender": ""
+        },
+        {
+          "name": "褚至叙",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0805": {
+      "members": [
+        {
+          "name": "胡峰贤",
+          "gender": ""
+        },
+        {
+          "name": "朱梓瀚",
+          "gender": ""
+        },
+        {
+          "name": "李国文",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1402": {
+      "members": [
+        {
+          "name": "冯瑞鹏",
+          "gender": ""
+        },
+        {
+          "name": "吴远轩",
+          "gender": ""
+        },
+        {
+          "name": "孙芃飞",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0302": {
+      "members": [
+        {
+          "name": "任俊璐",
+          "gender": ""
+        },
+        {
+          "name": "余紫涵",
+          "gender": ""
+        },
+        {
+          "name": "胡兴蕊",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C2002": {
+      "members": [
+        {
+          "name": "单翊",
+          "gender": ""
+        },
+        {
+          "name": "刘宇轩",
+          "gender": ""
+        },
+        {
+          "name": "刘浩萱",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1002": {
+      "members": [
+        {
+          "name": "曾凡宇",
+          "gender": ""
+        },
+        {
+          "name": "刘宇轩",
+          "gender": ""
+        },
+        {
+          "name": "马宇轩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0805": {
+      "members": [
+        {
+          "name": "高雪峰",
+          "gender": ""
+        },
+        {
+          "name": "余伟琦",
+          "gender": ""
+        },
+        {
+          "name": "刘俊泽",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1704": {
+      "members": [
+        {
+          "name": "简炜槟",
+          "gender": ""
+        },
+        {
+          "name": "陈俊浩",
+          "gender": ""
+        },
+        {
+          "name": "胡淳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0506": {
+      "members": [
+        {
+          "name": "林宇杰",
+          "gender": ""
+        },
+        {
+          "name": "张国忠",
+          "gender": ""
+        },
+        {
+          "name": "林禹帆",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1309": {
+      "members": [
+        {
+          "name": "张万里",
+          "gender": ""
+        },
+        {
+          "name": "宋亚泽",
+          "gender": ""
+        },
+        {
+          "name": "常斌",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1202": {
+      "members": [
+        {
+          "name": "关升恒",
+          "gender": ""
+        },
+        {
+          "name": "秦渠",
+          "gender": ""
+        },
+        {
+          "name": "张哲瑜",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1210": {
+      "members": [
+        {
+          "name": "刘博臻",
+          "gender": ""
+        },
+        {
+          "name": "何汶有",
+          "gender": ""
+        },
+        {
+          "name": "王彬宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1101": {
+      "members": [
+        {
+          "name": "徐翔",
+          "gender": ""
+        },
+        {
+          "name": "陆晓涵",
+          "gender": ""
+        },
+        {
+          "name": "方响",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1904": {
+      "members": [
+        {
+          "name": "张航乐",
+          "gender": ""
+        },
+        {
+          "name": "侍宇生",
+          "gender": ""
+        },
+        {
+          "name": "刘轩阳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1801": {
+      "members": [
+        {
+          "name": "赵雨薇",
+          "gender": ""
+        },
+        {
+          "name": "王紫馨",
+          "gender": ""
+        },
+        {
+          "name": "吕佳仪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1304": {
+      "members": [
+        {
+          "name": "黄昱昊",
+          "gender": ""
+        },
+        {
+          "name": "邓锦鸿",
+          "gender": ""
+        },
+        {
+          "name": "赖杜鸿",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0607": {
+      "members": [
+        {
+          "name": "梅子越",
+          "gender": ""
+        },
+        {
+          "name": "张贝妮",
+          "gender": ""
+        },
+        {
+          "name": "覃昶森",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1110": {
+      "members": [
+        {
+          "name": "崔君卓",
+          "gender": ""
+        },
+        {
+          "name": "黄梓辰",
+          "gender": ""
+        },
+        {
+          "name": "孙梓濠",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0705": {
+      "members": [
+        {
+          "name": "黄润秋",
+          "gender": ""
+        },
+        {
+          "name": "缪沁宏",
+          "gender": ""
+        },
+        {
+          "name": "陈奕帆",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1601": {
+      "members": [
+        {
+          "name": "韩子言",
+          "gender": ""
+        },
+        {
+          "name": "翁坤",
+          "gender": ""
+        },
+        {
+          "name": "张云哲",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1005": {
+      "members": [
+        {
+          "name": "赵宸",
+          "gender": ""
+        },
+        {
+          "name": "王晨宇",
+          "gender": ""
+        },
+        {
+          "name": "付雄亮",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B2007": {
+      "members": [
+        {
+          "name": "叶瑾轩",
+          "gender": ""
+        },
+        {
+          "name": "陈凌寒",
+          "gender": ""
+        },
+        {
+          "name": "吴雨宸",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1009": {
+      "members": [
+        {
+          "name": "卢昱辰",
+          "gender": ""
+        },
+        {
+          "name": "钱旻灏",
+          "gender": ""
+        },
+        {
+          "name": "程泽阳",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A2004": {
+      "members": [
+        {
+          "name": "黄涵",
+          "gender": ""
+        },
+        {
+          "name": "伍欣洋",
+          "gender": ""
+        },
+        {
+          "name": "柯文轩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B0710": {
+      "members": [
+        {
+          "name": "薛腾",
+          "gender": ""
+        },
+        {
+          "name": "张兆和",
+          "gender": ""
+        },
+        {
+          "name": "林子骞",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1302": {
+      "members": [
+        {
+          "name": "浦文钦",
+          "gender": ""
+        },
+        {
+          "name": "彭程",
+          "gender": ""
+        },
+        {
+          "name": "居家乐",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1801": {
+      "members": [
+        {
+          "name": "赵康焱",
+          "gender": ""
+        },
+        {
+          "name": "蔡真宇",
+          "gender": ""
+        },
+        {
+          "name": "彭时恺",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1707": {
+      "members": [
+        {
+          "name": "王之豪",
+          "gender": ""
+        },
+        {
+          "name": "张钟颢",
+          "gender": ""
+        },
+        {
+          "name": "高铭毅",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1701": {
+      "members": [
+        {
+          "name": "胡明昊",
+          "gender": ""
+        },
+        {
+          "name": "张铭杰",
+          "gender": ""
+        },
+        {
+          "name": "许俊武",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1207": {
+      "members": [
+        {
+          "name": "王思咏",
+          "gender": ""
+        },
+        {
+          "name": "黄义",
+          "gender": ""
+        },
+        {
+          "name": "刘星宇",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1703": {
+      "members": [
+        {
+          "name": "谢锴立",
+          "gender": ""
+        },
+        {
+          "name": "鲍骏锋",
+          "gender": ""
+        },
+        {
+          "name": "梁锦鸿",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1601": {
+      "members": [
+        {
+          "name": "林挺",
+          "gender": ""
+        },
+        {
+          "name": "樊云哲",
+          "gender": ""
+        },
+        {
+          "name": "肖溪峪",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B2009": {
+      "members": [
+        {
+          "name": "鹿晓帅",
+          "gender": ""
+        },
+        {
+          "name": "张一诺",
+          "gender": ""
+        },
+        {
+          "name": "黎尚京",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1804": {
+      "members": [
+        {
+          "name": "王川",
+          "gender": ""
+        },
+        {
+          "name": "李孝玉",
+          "gender": ""
+        },
+        {
+          "name": "文宝祥",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1109": {
+      "members": [
+        {
+          "name": "陈凯鑫",
+          "gender": ""
+        },
+        {
+          "name": "张雨晨",
+          "gender": ""
+        },
+        {
+          "name": "徐冉",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1008": {
+      "members": [
+        {
+          "name": "杨弘锐",
+          "gender": ""
+        },
+        {
+          "name": "林泽楷",
+          "gender": ""
+        },
+        {
+          "name": "张宇轩",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A0304": {
+      "members": [
+        {
+          "name": "魏翔吉",
+          "gender": ""
+        },
+        {
+          "name": "刘哲",
+          "gender": ""
+        },
+        {
+          "name": "王晨曦",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1607": {
+      "members": [
+        {
+          "name": "Sugarragchaa Tumur-Ochir",
+          "gender": ""
+        },
+        {
+          "name": "Buyannemekh Enkhbat",
+          "gender": ""
+        },
+        {
+          "name": "Bayarsaikhan Batzorig",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1410": {
+      "members": [
+        {
+          "name": "时祝鸣",
+          "gender": ""
+        },
+        {
+          "name": "李昊辰",
+          "gender": ""
+        },
+        {
+          "name": "赖钰",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1705": {
+      "members": [
+        {
+          "name": "印无忧",
+          "gender": ""
+        },
+        {
+          "name": "姜蒙",
+          "gender": ""
+        },
+        {
+          "name": "张旭景",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1703": {
+      "members": [
+        {
+          "name": "尚可",
+          "gender": ""
+        },
+        {
+          "name": "王浩然",
+          "gender": ""
+        },
+        {
+          "name": "李念",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "B1408": {
+      "members": [
+        {
+          "name": "李镐然",
+          "gender": ""
+        },
+        {
+          "name": "杨晨旭",
+          "gender": ""
+        },
+        {
+          "name": "黎精锐",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "A1807": {
+      "members": [
+        {
+          "name": "伍亚轩",
+          "gender": ""
+        },
+        {
+          "name": "武裕哲",
+          "gender": ""
+        },
+        {
+          "name": "陈雄斌",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    },
+    "C1902": {
+      "members": [
+        {
+          "name": "刘子健",
+          "gender": ""
+        },
+        {
+          "name": "王煜迪",
+          "gender": ""
+        },
+        {
+          "name": "于浩洋",
+          "gender": ""
+        }
+      ],
+      "organization_override": null
+    }
+  }
+}

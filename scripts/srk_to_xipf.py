@@ -268,8 +268,7 @@ def convert_srk(filepath: Path, year: int, contest_date: str = "",
     # Contest info
     contest = data.get("contest", {})
     if not contest_title:
-        title_data = contest.get("title", {})
-        contest_title = title_data.get("zh-CN") or title_data.get("fallback", "")
+        contest_title = normalize_text(contest.get("title", ""))
 
     if not contest_date:
         start_at = contest.get("startAt", "")
@@ -308,7 +307,7 @@ def convert_srk(filepath: Path, year: int, contest_date: str = "",
         team_name = normalize_text(user.get("name", ""))
         team_id = user.get("id", f"team_{idx}")
         organization = normalize_text(user.get("organization", ""))
-        official = user.get("official", False)
+        official = user.get("official", True)
         markers = _get_row_markers(user)
 
         # For provincial sub-contests: skip teams that don't carry the provincial marker

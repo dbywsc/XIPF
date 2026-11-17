@@ -1,0 +1,8481 @@
+{
+  "title": "2026–2027国际大学生程序设计竞赛贵州省赛·正式赛",
+  "year": 2026,
+  "date": "2026-09-13",
+  "teams": [
+    {
+      "id": "GZ2026-009",
+      "name": "三只蒟蒻牛",
+      "organization": "西华大学",
+      "official": true,
+      "rank": 1,
+      "org_rank": 1,
+      "solved": 8,
+      "penalty": 47280,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 240,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 960,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1680,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 2520,
+          "tries": 1
+        },
+        {
+          "alias": "E",
+          "result": "AC",
+          "time": 7800,
+          "tries": 3
+        },
+        {
+          "alias": "F",
+          "result": "AC",
+          "time": 11520,
+          "tries": 1
+        },
+        {
+          "alias": "G",
+          "result": "AC",
+          "time": 14460,
+          "tries": 1
+        },
+        {
+          "alias": "H",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "I",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 5400,
+          "tries": 1
+        }
+      ],
+      "medal": "gold",
+      "members": [
+        {
+          "name": "吴岚轩",
+          "gender": ""
+        },
+        {
+          "name": "莫鸿",
+          "gender": ""
+        },
+        {
+          "name": "郑颖",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "冠军",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-026",
+      "name": "鲸兆量化",
+      "organization": "鲸兆大学",
+      "official": false,
+      "rank": 2,
+      "org_rank": 0,
+      "solved": 7,
+      "penalty": 67380,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 240,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 6720,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 4620,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 6120,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": "AC",
+          "time": 10440,
+          "tries": 1
+        },
+        {
+          "alias": "F",
+          "result": "AC",
+          "time": 17400,
+          "tries": 7
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 8400,
+          "tries": 1
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "陈泽楷",
+          "gender": ""
+        },
+        {
+          "name": "郑宇",
+          "gender": ""
+        },
+        {
+          "name": "邱文硕",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-075",
+      "name": "领航者",
+      "organization": "江西农业大学",
+      "official": true,
+      "rank": 3,
+      "org_rank": 1,
+      "solved": 6,
+      "penalty": 23640,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 180,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 2400,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 600,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 3420,
+          "tries": 4
+        },
+        {
+          "alias": "E",
+          "result": "AC",
+          "time": 5400,
+          "tries": 1
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 6660,
+          "tries": 1
+        }
+      ],
+      "medal": "gold",
+      "members": [
+        {
+          "name": "刘圣丰",
+          "gender": ""
+        },
+        {
+          "name": "吴楚扬",
+          "gender": ""
+        },
+        {
+          "name": "汤浩",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "亚军",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-080",
+      "name": "银狼",
+      "organization": "南京工程学院",
+      "official": true,
+      "rank": 4,
+      "org_rank": 1,
+      "solved": 6,
+      "penalty": 33600,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 180,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 1260,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1620,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 4260,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": "RJ",
+          "time": 0,
+          "tries": 6
+        },
+        {
+          "alias": "F",
+          "result": "RJ",
+          "time": 0,
+          "tries": 3
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": "AC",
+          "time": 12900,
+          "tries": 5
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 3660,
+          "tries": 2
+        }
+      ],
+      "medal": "gold",
+      "members": [
+        {
+          "name": "丁昊",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "季军",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-069",
+      "name": "辣虾果冻萝卜干",
+      "organization": "石河子大学",
+      "official": false,
+      "rank": 5,
+      "org_rank": 0,
+      "solved": 6,
+      "penalty": 44400,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 240,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 8760,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2220,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 3000,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": "AC",
+          "time": 15900,
+          "tries": 1
+        },
+        {
+          "alias": "H",
+          "result": "RJ",
+          "time": 0,
+          "tries": 3
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 10560,
+          "tries": 1
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "岳展锐",
+          "gender": ""
+        },
+        {
+          "name": "苏麟",
+          "gender": ""
+        },
+        {
+          "name": "罗靖豪",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-061",
+      "name": "哥布林之家",
+      "organization": "广东金融学院",
+      "official": true,
+      "rank": 6,
+      "org_rank": 1,
+      "solved": 6,
+      "penalty": 54480,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 240,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 2760,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2340,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 3720,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": "AC",
+          "time": 13620,
+          "tries": 8
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 11280,
+          "tries": 8
+        }
+      ],
+      "medal": "gold",
+      "members": [
+        {
+          "name": "郭庆",
+          "gender": ""
+        },
+        {
+          "name": "陈优彬",
+          "gender": ""
+        },
+        {
+          "name": "林子健",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-034",
+      "name": "去WAWA超时买AC",
+      "organization": "贵州大学",
+      "official": true,
+      "rank": 7,
+      "org_rank": 1,
+      "solved": 5,
+      "penalty": 33540,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 4980,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3240,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 6540,
+          "tries": 4
+        },
+        {
+          "alias": "E",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": "RJ",
+          "time": 0,
+          "tries": 3
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 11160,
+          "tries": 1
+        }
+      ],
+      "medal": "gold",
+      "members": [
+        {
+          "name": "唐宇杰",
+          "gender": ""
+        },
+        {
+          "name": "刘海博",
+          "gender": ""
+        },
+        {
+          "name": "李景颖",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-020",
+      "name": "Whynot",
+      "organization": "湖北第二师范学院",
+      "official": true,
+      "rank": 8,
+      "org_rank": 1,
+      "solved": 5,
+      "penalty": 34500,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 4620,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3180,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 1140,
+          "tries": 1
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 15540,
+          "tries": 7
+        }
+      ],
+      "medal": "gold",
+      "members": [
+        {
+          "name": "陈瑞杰",
+          "gender": ""
+        },
+        {
+          "name": "魏传旭",
+          "gender": ""
+        },
+        {
+          "name": "肖梓恒",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-006",
+      "name": "柴烧曹记凉菜",
+      "organization": "江西农业大学",
+      "official": true,
+      "rank": 9,
+      "org_rank": 2,
+      "solved": 5,
+      "penalty": 37980,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 420,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 5100,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3060,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 10020,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": "RJ",
+          "time": 0,
+          "tries": 8
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 13260,
+          "tries": 2
+        }
+      ],
+      "medal": "gold",
+      "members": [
+        {
+          "name": "卢畅",
+          "gender": ""
+        },
+        {
+          "name": "柴泽平",
+          "gender": ""
+        },
+        {
+          "name": "曹政凯",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-073",
+      "name": "暴力胜过思考，打表替代大脑",
+      "organization": "湖北经济学院",
+      "official": true,
+      "rank": 10,
+      "org_rank": 1,
+      "solved": 5,
+      "penalty": 39240,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 420,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 5280,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3060,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 10320,
+          "tries": 4
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": "AC",
+          "time": 15240,
+          "tries": 1
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "gold",
+      "members": [
+        {
+          "name": "陈怡冰",
+          "gender": ""
+        },
+        {
+          "name": "李鑫业",
+          "gender": ""
+        },
+        {
+          "name": "刘天浩",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-044",
+      "name": "燃烧精血也要AK",
+      "organization": "广东金融学院",
+      "official": true,
+      "rank": 11,
+      "org_rank": 2,
+      "solved": 5,
+      "penalty": 45720,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 5940,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1680,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 11460,
+          "tries": 4
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 16500,
+          "tries": 4
+        }
+      ],
+      "medal": "gold",
+      "members": [
+        {
+          "name": "翁博",
+          "gender": ""
+        },
+        {
+          "name": "张建镇",
+          "gender": ""
+        },
+        {
+          "name": "叶兆谦",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-024",
+      "name": "队名",
+      "organization": "西南石油大学",
+      "official": true,
+      "rank": 12,
+      "org_rank": 1,
+      "solved": 4,
+      "penalty": 10740,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 180,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 4860,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1440,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 4140,
+          "tries": 1
+        },
+        {
+          "alias": "E",
+          "result": "RJ",
+          "time": 0,
+          "tries": 6
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 8
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "罗赐曦",
+          "gender": ""
+        },
+        {
+          "name": "张程晰",
+          "gender": ""
+        },
+        {
+          "name": "郭宇航",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-071",
+      "name": "不漏细节少交WA",
+      "organization": "江西农业大学",
+      "official": true,
+      "rank": 13,
+      "org_rank": 3,
+      "solved": 4,
+      "penalty": 12720,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 4800,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1920,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 4320,
+          "tries": 1
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 11
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "毛文杰",
+          "gender": ""
+        },
+        {
+          "name": "张荣鑫",
+          "gender": ""
+        },
+        {
+          "name": "叶淑萌",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-019",
+      "name": "你是凑企鹅你是凑企鹅你是谁呀",
+      "organization": "西安邮电大学",
+      "official": true,
+      "rank": 14,
+      "org_rank": 1,
+      "solved": 4,
+      "penalty": 15720,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 3660,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1560,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 5280,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": "RJ",
+          "time": 0,
+          "tries": 7
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 7
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "栗子轩",
+          "gender": ""
+        },
+        {
+          "name": "周剑鑫",
+          "gender": ""
+        },
+        {
+          "name": "刘冠宇",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-086",
+      "name": "你怎么知道我英语四级375",
+      "organization": "广东金融学院",
+      "official": true,
+      "rank": 15,
+      "org_rank": 3,
+      "solved": 4,
+      "penalty": 19380,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 3480,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2040,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 9900,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "刘紫萱",
+          "gender": ""
+        },
+        {
+          "name": "李思甜",
+          "gender": ""
+        },
+        {
+          "name": "郑博诚",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-012",
+      "name": "芙芙天下第一",
+      "organization": "东莞理工学院",
+      "official": true,
+      "rank": 16,
+      "org_rank": 1,
+      "solved": 4,
+      "penalty": 19620,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 9900,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1200,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 4620,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "李海宇",
+          "gender": ""
+        },
+        {
+          "name": "盛泽斌",
+          "gender": ""
+        },
+        {
+          "name": "李明洋",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-017",
+      "name": "给小睦黄瓜叠三层fever",
+      "organization": "东莞理工学院",
+      "official": true,
+      "rank": 17,
+      "org_rank": 2,
+      "solved": 4,
+      "penalty": 19800,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 10080,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1620,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 5280,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "林航",
+          "gender": ""
+        },
+        {
+          "name": "孙永霖",
+          "gender": ""
+        },
+        {
+          "name": "温学森",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-065",
+      "name": "哈吉米南北绿豆",
+      "organization": "广西科技大学",
+      "official": true,
+      "rank": 18,
+      "org_rank": 1,
+      "solved": 4,
+      "penalty": 21480,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 10620,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1680,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 6420,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 5
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "林嘉秋",
+          "gender": ""
+        },
+        {
+          "name": "姚思源",
+          "gender": ""
+        },
+        {
+          "name": "叶怡姿",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-030",
+      "name": "巴巴博弈",
+      "organization": "东莞理工学院",
+      "official": true,
+      "rank": 19,
+      "org_rank": 3,
+      "solved": 4,
+      "penalty": 21720,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 5160,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1560,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 10920,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "林靖康",
+          "gender": ""
+        },
+        {
+          "name": "况有为",
+          "gender": ""
+        },
+        {
+          "name": "陈锦豪",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-031",
+      "name": "你老急什么？",
+      "organization": "湖北经济学院",
+      "official": true,
+      "rank": 20,
+      "org_rank": 2,
+      "solved": 4,
+      "penalty": 22380,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 8700,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1560,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 5760,
+          "tries": 4
+        },
+        {
+          "alias": "E",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "张全政",
+          "gender": ""
+        },
+        {
+          "name": "郑奥",
+          "gender": ""
+        },
+        {
+          "name": "杨佳慧",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-083",
+      "name": "Happy 猫和他的小伙伴（秽土转生版）",
+      "organization": "贵州财经大学",
+      "official": true,
+      "rank": 21,
+      "org_rank": 1,
+      "solved": 4,
+      "penalty": 24480,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 180,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 5520,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1800,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "AC",
+          "time": 14460,
+          "tries": 3
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "郑力凡",
+          "gender": ""
+        },
+        {
+          "name": "肖大海",
+          "gender": ""
+        },
+        {
+          "name": "陈余飞",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-008",
+      "name": "Herilon",
+      "organization": "湖北第二师范学院",
+      "official": true,
+      "rank": 22,
+      "org_rank": 2,
+      "solved": 4,
+      "penalty": 25200,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 8400,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1440,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 10020,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "杜恒卓",
+          "gender": ""
+        },
+        {
+          "name": "施睿杰",
+          "gender": ""
+        },
+        {
+          "name": "龙智杰",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-014",
+      "name": "不知道脸上是泪水还是队长的口水",
+      "organization": "成都理工大学工程技术学院",
+      "official": true,
+      "rank": 23,
+      "org_rank": 1,
+      "solved": 4,
+      "penalty": 25440,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 3
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 7320,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2220,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 11940,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": "RJ",
+          "time": 0,
+          "tries": 6
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "孔维杰",
+          "gender": ""
+        },
+        {
+          "name": "黎雄",
+          "gender": ""
+        },
+        {
+          "name": "邹宇轩",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-004",
+      "name": "剑来",
+      "organization": "贵州工程应用技术学院",
+      "official": true,
+      "rank": 24,
+      "org_rank": 1,
+      "solved": 4,
+      "penalty": 25620,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 420,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 5880,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 4620,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 12180,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "张晓宇",
+          "gender": ""
+        },
+        {
+          "name": "阙小坪",
+          "gender": ""
+        },
+        {
+          "name": "吴彪",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-049",
+      "name": "肘肘肘",
+      "organization": "华中农业大学",
+      "official": true,
+      "rank": 25,
+      "org_rank": 1,
+      "solved": 4,
+      "penalty": 30780,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 2700,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1800,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 15060,
+          "tries": 9
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "吕博宇",
+          "gender": ""
+        },
+        {
+          "name": "方景宇",
+          "gender": ""
+        },
+        {
+          "name": "王文曦",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-085",
+      "name": "只会暴力和罚时",
+      "organization": "东莞理工学院",
+      "official": true,
+      "rank": 26,
+      "org_rank": 4,
+      "solved": 4,
+      "penalty": 33600,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 420,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 17460,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2580,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 9480,
+          "tries": 1
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "唐俊杰",
+          "gender": ""
+        },
+        {
+          "name": "张博瀚",
+          "gender": ""
+        },
+        {
+          "name": "伍健铭",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-055",
+      "name": "我队友会弹春日影吗",
+      "organization": "春日影大学",
+      "official": false,
+      "rank": 27,
+      "org_rank": 0,
+      "solved": 4,
+      "penalty": 33600,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 480,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 17160,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 4080,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 7020,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "胡浩荣",
+          "gender": ""
+        },
+        {
+          "name": "沈汉强",
+          "gender": ""
+        },
+        {
+          "name": "林志强",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-041",
+      "name": "冬日影色舞",
+      "organization": "西南石油大学",
+      "official": true,
+      "rank": 28,
+      "org_rank": 2,
+      "solved": 4,
+      "penalty": 38700,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 7320,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2100,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 13260,
+          "tries": 12
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "H",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "I",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "叶春良",
+          "gender": ""
+        },
+        {
+          "name": "刘跃",
+          "gender": ""
+        },
+        {
+          "name": "谢彬",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-048",
+      "name": "大改要想",
+      "organization": "东莞理工学院",
+      "official": true,
+      "rank": 29,
+      "org_rank": 5,
+      "solved": 4,
+      "penalty": 42180,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 480,
+          "tries": 3
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 10980,
+          "tries": 11
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1920,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 11940,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        }
+      ],
+      "medal": "silver",
+      "members": [
+        {
+          "name": "林学军",
+          "gender": ""
+        },
+        {
+          "name": "胡孟柯",
+          "gender": ""
+        },
+        {
+          "name": "陈仰帆",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-063",
+      "name": "砂糖橘看日出",
+      "organization": "江西农业大学",
+      "official": true,
+      "rank": 30,
+      "org_rank": 4,
+      "solved": 4,
+      "penalty": 46620,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 12540,
+          "tries": 7
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 10020,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 10440,
+          "tries": 6
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "万家林",
+          "gender": ""
+        },
+        {
+          "name": "殷智宇",
+          "gender": ""
+        },
+        {
+          "name": "刘益平",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-068",
+      "name": "NOI没拿到的牌子就在ICPC拿吧",
+      "organization": "内蒙古工业大学",
+      "official": true,
+      "rank": 31,
+      "org_rank": 1,
+      "solved": 4,
+      "penalty": 50460,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 180,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 9960,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2880,
+          "tries": 4
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 16980,
+          "tries": 15
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "李耀",
+          "gender": ""
+        },
+        {
+          "name": "李中然",
+          "gender": ""
+        },
+        {
+          "name": "孙庆鹤",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-016",
+      "name": "还是AC更自在",
+      "organization": "贵州大学",
+      "official": true,
+      "rank": 32,
+      "org_rank": 2,
+      "solved": 4,
+      "penalty": 51420,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 240,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 15420,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 4080,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 17160,
+          "tries": 9
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "孙云飞",
+          "gender": ""
+        },
+        {
+          "name": "刘福焱",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-070",
+      "name": "暂无",
+      "organization": "江西师范大学",
+      "official": true,
+      "rank": 33,
+      "org_rank": 1,
+      "solved": 4,
+      "penalty": 53520,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 720,
+          "tries": 4
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 13500,
+          "tries": 6
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 6840,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 14340,
+          "tries": 7
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "王志文",
+          "gender": ""
+        },
+        {
+          "name": "张昊杰",
+          "gender": ""
+        },
+        {
+          "name": "朱粤松",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-033",
+      "name": "只因杂鱼队长上不了CF绿名 身为队里颜值担当的我被迫上位",
+      "organization": "广东金融学院",
+      "official": true,
+      "rank": 34,
+      "org_rank": 4,
+      "solved": 3,
+      "penalty": 6060,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 3780,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1860,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 10
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "江明徽",
+          "gender": ""
+        },
+        {
+          "name": "张文曦",
+          "gender": ""
+        },
+        {
+          "name": "陈泽松",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-050",
+      "name": "嘿！这是你的益达",
+      "organization": "五邑大学",
+      "official": true,
+      "rank": 35,
+      "org_rank": 1,
+      "solved": 3,
+      "penalty": 11160,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 420,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 6420,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1860,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 9
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "梁信滔",
+          "gender": ""
+        },
+        {
+          "name": "陈伟强",
+          "gender": ""
+        },
+        {
+          "name": "黎俊毅",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-036",
+      "name": "比赛可以输，汉堡必须吃双份",
+      "organization": "江西农业大学",
+      "official": true,
+      "rank": 36,
+      "org_rank": 5,
+      "solved": 3,
+      "penalty": 12660,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 10
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1800,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 9180,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "王海玉",
+          "gender": ""
+        },
+        {
+          "name": "张楚",
+          "gender": ""
+        },
+        {
+          "name": "张广晟",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-087",
+      "name": "我要在舞萌DX上打World Final！",
+      "organization": "南京工程学院",
+      "official": true,
+      "rank": 37,
+      "org_rank": 2,
+      "solved": 3,
+      "penalty": 13380,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 240,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 10560,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1320,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 9
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "鲍姝宁",
+          "gender": ""
+        },
+        {
+          "name": "于航",
+          "gender": ""
+        },
+        {
+          "name": "田宇航",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-039",
+      "name": "豆包豆包，帮我生成一个队名",
+      "organization": "广西科技大学",
+      "official": true,
+      "rank": 38,
+      "org_rank": 2,
+      "solved": 3,
+      "penalty": 14520,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 9720,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3300,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 6
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "余绍龙",
+          "gender": ""
+        },
+        {
+          "name": "李嘉晨",
+          "gender": ""
+        },
+        {
+          "name": "叶丹",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-010",
+      "name": "贪心优化者",
+      "organization": "太原理工大学",
+      "official": true,
+      "rank": 39,
+      "org_rank": 1,
+      "solved": 3,
+      "penalty": 14700,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 780,
+          "tries": 3
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 7320,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3000,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 9
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "I",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "J",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "郭超逸",
+          "gender": ""
+        },
+        {
+          "name": "张佳坤",
+          "gender": ""
+        },
+        {
+          "name": "姚凯",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-088",
+      "name": "华侨大学初出茅庐队",
+      "organization": "华侨大学",
+      "official": true,
+      "rank": 40,
+      "org_rank": 1,
+      "solved": 3,
+      "penalty": 17580,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 11700,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3120,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "李卓希",
+          "gender": ""
+        },
+        {
+          "name": "何穗希",
+          "gender": ""
+        },
+        {
+          "name": "郑耀华",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-067",
+      "name": "我永远喜欢小野寺小咲",
+      "organization": "安徽建筑大学",
+      "official": true,
+      "rank": 41,
+      "org_rank": 1,
+      "solved": 3,
+      "penalty": 18360,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 720,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 14040,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2340,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 4
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "孙林川",
+          "gender": ""
+        },
+        {
+          "name": "王乃炜",
+          "gender": ""
+        },
+        {
+          "name": "程伟宁",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-081",
+      "name": "三九琪露诺队",
+      "organization": "贵州民族大学",
+      "official": true,
+      "rank": 42,
+      "org_rank": 1,
+      "solved": 3,
+      "penalty": 18480,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 480,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 14400,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2400,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 5
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "曹宪浙",
+          "gender": ""
+        },
+        {
+          "name": "王亦凡",
+          "gender": ""
+        },
+        {
+          "name": "林铭浩",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-005",
+      "name": "天菩萨",
+      "organization": "贵州商学院",
+      "official": true,
+      "rank": 43,
+      "org_rank": 1,
+      "solved": 3,
+      "penalty": 18600,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 13980,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1860,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "张志伟",
+          "gender": ""
+        },
+        {
+          "name": "黄灿睿",
+          "gender": ""
+        },
+        {
+          "name": "罗文焯",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-082",
+      "name": "01",
+      "organization": "西南石油大学",
+      "official": true,
+      "rank": 44,
+      "org_rank": 3,
+      "solved": 3,
+      "penalty": 18600,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 660,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 14400,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1080,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 12
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "夏鑫宇",
+          "gender": ""
+        },
+        {
+          "name": "刘源",
+          "gender": ""
+        },
+        {
+          "name": "孙磊",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-079",
+      "name": "芸芸众生，博弈代码",
+      "organization": "江西师范大学",
+      "official": true,
+      "rank": 45,
+      "org_rank": 2,
+      "solved": 3,
+      "penalty": 18960,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 11760,
+          "tries": 5
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1980,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 6
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "刘凌福",
+          "gender": ""
+        },
+        {
+          "name": "谢子骏",
+          "gender": ""
+        },
+        {
+          "name": "黄行浩",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-038",
+      "name": "前面的题目以后再来探索吧",
+      "organization": "贵州师范大学",
+      "official": true,
+      "rank": 46,
+      "org_rank": 1,
+      "solved": 3,
+      "penalty": 20280,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 480,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 14520,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2820,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "覃浩轩",
+          "gender": ""
+        },
+        {
+          "name": "周景东",
+          "gender": ""
+        },
+        {
+          "name": "靳凯洋",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-054",
+      "name": "WA学弟",
+      "organization": "凯里学院",
+      "official": true,
+      "rank": 47,
+      "org_rank": 1,
+      "solved": 3,
+      "penalty": 21360,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 180,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 9840,
+          "tries": 8
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2820,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "杨知非",
+          "gender": ""
+        },
+        {
+          "name": "金恒宇",
+          "gender": ""
+        },
+        {
+          "name": "张新民",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-029",
+      "name": "AAA智识星神批发",
+      "organization": "贵州师范学院",
+      "official": true,
+      "rank": 48,
+      "org_rank": 1,
+      "solved": 3,
+      "penalty": 22260,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 720,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 15840,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3180,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 8
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "王子豪",
+          "gender": ""
+        },
+        {
+          "name": "刘亚涛",
+          "gender": ""
+        },
+        {
+          "name": "刘宇轩",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-059",
+      "name": "逐火之蛾",
+      "organization": "成都理工大学工程技术学院",
+      "official": true,
+      "rank": 49,
+      "org_rank": 2,
+      "solved": 3,
+      "penalty": 22500,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 480,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 16980,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3780,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "谢旭",
+          "gender": ""
+        },
+        {
+          "name": "陈茂杰",
+          "gender": ""
+        },
+        {
+          "name": "吴忠鑫",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-037",
+      "name": "对对队",
+      "organization": "贵州大学",
+      "official": true,
+      "rank": 50,
+      "org_rank": 3,
+      "solved": 3,
+      "penalty": 24000,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 840,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 7860,
+          "tries": 7
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3240,
+          "tries": 4
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "陈鑫",
+          "gender": ""
+        },
+        {
+          "name": "张章",
+          "gender": ""
+        },
+        {
+          "name": "蔡玉",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-051",
+      "name": "旮旯给木领域大蛇",
+      "organization": "江西农业大学",
+      "official": true,
+      "rank": 51,
+      "org_rank": 6,
+      "solved": 3,
+      "penalty": 28140,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 240,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3420,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "AC",
+          "time": 17220,
+          "tries": 7
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "龙轩",
+          "gender": ""
+        },
+        {
+          "name": "王博涵",
+          "gender": ""
+        },
+        {
+          "name": "方淳铭",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-028",
+      "name": "不认真的雪",
+      "organization": "江西农业大学",
+      "official": true,
+      "rank": 52,
+      "org_rank": 7,
+      "solved": 3,
+      "penalty": 29880,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 17580,
+          "tries": 8
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2280,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "余天顺",
+          "gender": ""
+        },
+        {
+          "name": "王珏",
+          "gender": ""
+        },
+        {
+          "name": "钟志程",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-066",
+      "name": "编译器说我队",
+      "organization": "东莞理工学院",
+      "official": true,
+      "rank": 53,
+      "org_rank": 6,
+      "solved": 3,
+      "penalty": 33120,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 300,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 17040,
+          "tries": 6
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 7260,
+          "tries": 3
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "张懿",
+          "gender": ""
+        },
+        {
+          "name": "李想",
+          "gender": ""
+        },
+        {
+          "name": "彭腾锋",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-077",
+      "name": "开始懂了",
+      "organization": "贵州师范大学",
+      "official": true,
+      "rank": 54,
+      "org_rank": 2,
+      "solved": 3,
+      "penalty": 33360,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 240,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 16560,
+          "tries": 5
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 11700,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "bronze",
+      "members": [
+        {
+          "name": "刘明辉",
+          "gender": ""
+        },
+        {
+          "name": "宁校宽",
+          "gender": ""
+        },
+        {
+          "name": "李千骜",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-011",
+      "name": "未名舟",
+      "organization": "西安石油大学",
+      "official": true,
+      "rank": 55,
+      "org_rank": 1,
+      "solved": 3,
+      "penalty": 33480,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 540,
+          "tries": 3
+        },
+        {
+          "alias": "B",
+          "result": "AC",
+          "time": 17880,
+          "tries": 8
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 4260,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "温奕翔",
+          "gender": ""
+        },
+        {
+          "name": "吴桐瑀",
+          "gender": ""
+        },
+        {
+          "name": "王佳乐",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-007",
+      "name": "用奶龙的奶奶奶龙奶龙会不会被奶死",
+      "organization": "华中农业大学",
+      "official": true,
+      "rank": 56,
+      "org_rank": 2,
+      "solved": 2,
+      "penalty": 1800,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 5
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 1440,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": "RJ",
+          "time": 0,
+          "tries": 5
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "潘玺名",
+          "gender": ""
+        },
+        {
+          "name": "张晨曦",
+          "gender": ""
+        },
+        {
+          "name": "王晗",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-052",
+      "name": "你说的队！",
+      "organization": "贵州民族大学",
+      "official": true,
+      "rank": 57,
+      "org_rank": 2,
+      "solved": 2,
+      "penalty": 3000,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 600,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2340,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 7
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "支杰",
+          "gender": ""
+        },
+        {
+          "name": "郑泽",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-035",
+      "name": "少吃点",
+      "organization": "贵州民族大学",
+      "official": true,
+      "rank": 58,
+      "org_rank": 3,
+      "solved": 2,
+      "penalty": 3120,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 600,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 8
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2460,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 4
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "沈长仪",
+          "gender": ""
+        },
+        {
+          "name": "杜雨懋",
+          "gender": ""
+        },
+        {
+          "name": "陈德",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-062",
+      "name": "平平队",
+      "organization": "福州工商学院",
+      "official": true,
+      "rank": 59,
+      "org_rank": 1,
+      "solved": 2,
+      "penalty": 3600,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3180,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "罗平",
+          "gender": ""
+        },
+        {
+          "name": "傅元坤",
+          "gender": ""
+        },
+        {
+          "name": "吴光达",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-076",
+      "name": "关注塔菲喵",
+      "organization": "广西科技大学",
+      "official": true,
+      "rank": 60,
+      "org_rank": 3,
+      "solved": 2,
+      "penalty": 4080,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 540,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3540,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "苏逸翔",
+          "gender": ""
+        },
+        {
+          "name": "朱晨恺",
+          "gender": ""
+        },
+        {
+          "name": "杨骐荣",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-022",
+      "name": "熬过所有人",
+      "organization": "成都理工大学工程技术学院",
+      "official": true,
+      "rank": 61,
+      "org_rank": 3,
+      "solved": 2,
+      "penalty": 4140,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 720,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3360,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "王平瑞",
+          "gender": ""
+        },
+        {
+          "name": "姜天鑫",
+          "gender": ""
+        },
+        {
+          "name": "李鑫淼",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-042",
+      "name": "A三题全员女装",
+      "organization": "贵州工程应用技术学院",
+      "official": true,
+      "rank": 62,
+      "org_rank": 2,
+      "solved": 2,
+      "penalty": 4200,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 8
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2580,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "E",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "F",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "I",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "J",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "邓玉紫",
+          "gender": ""
+        },
+        {
+          "name": "卢瑶",
+          "gender": ""
+        },
+        {
+          "name": "李贝",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-074",
+      "name": "写的都对",
+      "organization": "贵州民族大学",
+      "official": true,
+      "rank": 63,
+      "org_rank": 4,
+      "solved": 2,
+      "penalty": 4380,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 720,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3600,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 7
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "韦洒",
+          "gender": ""
+        },
+        {
+          "name": "袁永丽",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-047",
+      "name": "我欲乘风",
+      "organization": "贵州民族大学",
+      "official": true,
+      "rank": 64,
+      "org_rank": 5,
+      "solved": 2,
+      "penalty": 4680,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 600,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 4020,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "龙凤",
+          "gender": ""
+        },
+        {
+          "name": "刘昱伶",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-018",
+      "name": "食堂打饭不要插队",
+      "organization": "成都锦城学院",
+      "official": true,
+      "rank": 65,
+      "org_rank": 1,
+      "solved": 2,
+      "penalty": 5100,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 480,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 2160,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "徐松",
+          "gender": ""
+        },
+        {
+          "name": "刘佳馨",
+          "gender": ""
+        },
+        {
+          "name": "付云龙",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-023",
+      "name": "你码不过我你信不信",
+      "organization": "广西科技大学",
+      "official": true,
+      "rank": 66,
+      "org_rank": 4,
+      "solved": 2,
+      "penalty": 6120,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 240,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3420,
+          "tries": 3
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 8
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "曾锦恩",
+          "gender": ""
+        },
+        {
+          "name": "邹智博",
+          "gender": ""
+        },
+        {
+          "name": "覃朗",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-032",
+      "name": "霹雳火",
+      "organization": "贵州师范大学",
+      "official": true,
+      "rank": 67,
+      "org_rank": 3,
+      "solved": 2,
+      "penalty": 6540,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 780,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 7
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 5760,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "张良杰",
+          "gender": ""
+        },
+        {
+          "name": "龙江",
+          "gender": ""
+        },
+        {
+          "name": "郭定洁",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-027",
+      "name": "acm不能ac只能当m",
+      "organization": "贵州民族大学",
+      "official": true,
+      "rank": 68,
+      "org_rank": 6,
+      "solved": 2,
+      "penalty": 6660,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 540,
+          "tries": 3
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 3720,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 5
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "万昱炜",
+          "gender": ""
+        },
+        {
+          "name": "吴靖",
+          "gender": ""
+        },
+        {
+          "name": "李科瑾",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-001",
+      "name": "WA了就罢了",
+      "organization": "贵州民族大学",
+      "official": true,
+      "rank": 69,
+      "org_rank": 7,
+      "solved": 2,
+      "penalty": 7320,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 1620,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 5640,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 4
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "蔡广滨",
+          "gender": ""
+        },
+        {
+          "name": "车旋",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-013",
+      "name": "贵师大数科",
+      "organization": "贵州师范大学",
+      "official": true,
+      "rank": 70,
+      "org_rank": 4,
+      "solved": 2,
+      "penalty": 7440,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 780,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 7
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 5460,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "杨铭",
+          "gender": ""
+        },
+        {
+          "name": "徐朝阳",
+          "gender": ""
+        },
+        {
+          "name": "赵茂杰",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-078",
+      "name": "这是个很酷的名字",
+      "organization": "贵州商学院",
+      "official": true,
+      "rank": 71,
+      "org_rank": 2,
+      "solved": 2,
+      "penalty": 9600,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 360,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 4
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 4380,
+          "tries": 5
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 11
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "袁旭",
+          "gender": ""
+        },
+        {
+          "name": "叶子仁",
+          "gender": ""
+        },
+        {
+          "name": "宋豪进",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-046",
+      "name": "long long",
+      "organization": "黔南民族师范学院",
+      "official": true,
+      "rank": 72,
+      "org_rank": 1,
+      "solved": 2,
+      "penalty": 9780,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 720,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 5400,
+          "tries": 3
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "刘长龙",
+          "gender": ""
+        },
+        {
+          "name": "曾一凡",
+          "gender": ""
+        },
+        {
+          "name": "干林锋",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-021",
+      "name": "沐星",
+      "organization": "贵州工程应用技术学院",
+      "official": true,
+      "rank": 73,
+      "org_rank": 3,
+      "solved": 2,
+      "penalty": 10020,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 1200,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 7
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 8820,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "陆云成",
+          "gender": ""
+        },
+        {
+          "name": "司刘阳",
+          "gender": ""
+        },
+        {
+          "name": "佘俊登",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-084",
+      "name": "酷",
+      "organization": "黔南民族师范学院",
+      "official": true,
+      "rank": 74,
+      "org_rank": 2,
+      "solved": 2,
+      "penalty": 10560,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 1200,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 5
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 6960,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 3
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "何澜",
+          "gender": ""
+        },
+        {
+          "name": "麴天扬",
+          "gender": ""
+        },
+        {
+          "name": "程天兵",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-043",
+      "name": "遇到困难就睡大觉",
+      "organization": "贵州师范学院",
+      "official": true,
+      "rank": 75,
+      "org_rank": 2,
+      "solved": 2,
+      "penalty": 11820,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 720,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 8700,
+          "tries": 3
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "王静",
+          "gender": ""
+        },
+        {
+          "name": "王嘉宇",
+          "gender": ""
+        },
+        {
+          "name": "向胜鑫",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-060",
+      "name": "SKT第一",
+      "organization": "萍乡学院",
+      "official": true,
+      "rank": 76,
+      "org_rank": 1,
+      "solved": 2,
+      "penalty": 12600,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 780,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 8160,
+          "tries": 3
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "王文鑫",
+          "gender": ""
+        },
+        {
+          "name": "熊鹏翔",
+          "gender": ""
+        },
+        {
+          "name": "汪恪丞",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-002",
+      "name": "单挑贵州省赛真的会赢吗",
+      "organization": "山西工商学院",
+      "official": true,
+      "rank": 77,
+      "org_rank": 1,
+      "solved": 2,
+      "penalty": 16080,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 720,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 9360,
+          "tries": 6
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 5
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "谢志华",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-072",
+      "name": "重生之评测机把我TLE然后我觉醒了暗黑算法",
+      "organization": "桂林理工大学",
+      "official": false,
+      "rank": 78,
+      "org_rank": 0,
+      "solved": 2,
+      "penalty": 16440,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 480,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 9960,
+          "tries": 5
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 11
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "冉鸿远",
+          "gender": ""
+        },
+        {
+          "name": "邵云舒",
+          "gender": ""
+        },
+        {
+          "name": "吕津锋",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-045",
+      "name": "代码定乾坤",
+      "organization": "贵州中医药大学时珍学院",
+      "official": true,
+      "rank": 79,
+      "org_rank": 1,
+      "solved": 2,
+      "penalty": 16560,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 2460,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 5
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 11700,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "朱玉龙",
+          "gender": ""
+        },
+        {
+          "name": "汪浩然",
+          "gender": ""
+        },
+        {
+          "name": "吴景浩",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-056",
+      "name": "你问我们为什么这么甜，因为我们有个糖王",
+      "organization": "贵州民族大学",
+      "official": true,
+      "rank": 80,
+      "org_rank": 8,
+      "solved": 2,
+      "penalty": 17160,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 960,
+          "tries": 7
+        },
+        {
+          "alias": "B",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 7800,
+          "tries": 2
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 6
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "王鑫",
+          "gender": ""
+        },
+        {
+          "name": "田坤",
+          "gender": ""
+        },
+        {
+          "name": "冉登谕",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-053",
+      "name": "三个臭皮匠",
+      "organization": "贵州中医药大学时珍学院",
+      "official": true,
+      "rank": 81,
+      "org_rank": 2,
+      "solved": 2,
+      "penalty": 19140,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 1080,
+          "tries": 4
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 10860,
+          "tries": 4
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "陈纯耀烨",
+          "gender": ""
+        },
+        {
+          "name": "冉永方",
+          "gender": ""
+        },
+        {
+          "name": "王鹏程",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-064",
+      "name": "静默序列",
+      "organization": "贵州师范大学",
+      "official": true,
+      "rank": 82,
+      "org_rank": 5,
+      "solved": 2,
+      "penalty": 19620,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 1860,
+          "tries": 4
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 9
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 14160,
+          "tries": 1
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "秦志远",
+          "gender": ""
+        },
+        {
+          "name": "李星呈",
+          "gender": ""
+        },
+        {
+          "name": "吕德华",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-015",
+      "name": "WA学长",
+      "organization": "凯里学院",
+      "official": true,
+      "rank": 83,
+      "org_rank": 2,
+      "solved": 2,
+      "penalty": 23040,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 1860,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 3
+        },
+        {
+          "alias": "C",
+          "result": "AC",
+          "time": 15180,
+          "tries": 6
+        },
+        {
+          "alias": "D",
+          "result": "RJ",
+          "time": 0,
+          "tries": 9
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "高剑鸿",
+          "gender": ""
+        },
+        {
+          "name": "李海量",
+          "gender": ""
+        },
+        {
+          "name": "蒋桐",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-058",
+      "name": "精密计算者",
+      "organization": "黔南民族师范学院",
+      "official": true,
+      "rank": 84,
+      "org_rank": 3,
+      "solved": 1,
+      "penalty": 540,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 540,
+          "tries": 1
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 5
+        },
+        {
+          "alias": "C",
+          "result": "RJ",
+          "time": 0,
+          "tries": 4
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "史旭东",
+          "gender": ""
+        },
+        {
+          "name": "刘永胜",
+          "gender": ""
+        },
+        {
+          "name": "蒋煜华",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-003",
+      "name": "卷心菜",
+      "organization": "贵州师范学院",
+      "official": true,
+      "rank": 85,
+      "org_rank": 3,
+      "solved": 1,
+      "penalty": 3180,
+      "problems": [
+        {
+          "alias": "A",
+          "result": "AC",
+          "time": 1980,
+          "tries": 2
+        },
+        {
+          "alias": "B",
+          "result": "RJ",
+          "time": 0,
+          "tries": 2
+        },
+        {
+          "alias": "C",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": "RJ",
+          "time": 0,
+          "tries": 1
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "罗佳佳",
+          "gender": ""
+        },
+        {
+          "name": "韦可盈",
+          "gender": ""
+        },
+        {
+          "name": "李红桃",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-025",
+      "name": "朗朗晴天",
+      "organization": "江西软件职业技术大学",
+      "official": true,
+      "rank": 86,
+      "org_rank": 1,
+      "solved": 0,
+      "penalty": 0,
+      "problems": [
+        {
+          "alias": "A",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "B",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "C",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "杨欢欢",
+          "gender": ""
+        },
+        {
+          "name": "曾络",
+          "gender": ""
+        },
+        {
+          "name": "卢嫕婕妤",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-040",
+      "name": "Runtime Error？",
+      "organization": "六盘水师范学院",
+      "official": true,
+      "rank": 87,
+      "org_rank": 1,
+      "solved": 0,
+      "penalty": 0,
+      "problems": [
+        {
+          "alias": "A",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "B",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "C",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "张鹏程",
+          "gender": ""
+        },
+        {
+          "name": "潘小线",
+          "gender": ""
+        },
+        {
+          "name": "杨金兰",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    },
+    {
+      "id": "GZ2026-057",
+      "name": "转生马桶遇见便秘美少女",
+      "organization": "华南农业大学",
+      "official": true,
+      "rank": 88,
+      "org_rank": 1,
+      "solved": 0,
+      "penalty": 0,
+      "problems": [
+        {
+          "alias": "A",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "B",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "C",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "D",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "E",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "F",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "G",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "H",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "I",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "J",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        },
+        {
+          "alias": "K",
+          "result": null,
+          "time": 0,
+          "tries": 0
+        }
+      ],
+      "medal": "",
+      "members": [
+        {
+          "name": "颜乾彪",
+          "gender": ""
+        },
+        {
+          "name": "陈钢",
+          "gender": ""
+        },
+        {
+          "name": "钱志远",
+          "gender": ""
+        }
+      ],
+      "girl_team": false,
+      "champion": "",
+      "division_medals": {}
+    }
+  ],
+  "problems": [
+    {
+      "alias": "A",
+      "accepted": 85,
+      "submitted": 123
+    },
+    {
+      "alias": "B",
+      "accepted": 53,
+      "submitted": 282
+    },
+    {
+      "alias": "C",
+      "accepted": 83,
+      "submitted": 136
+    },
+    {
+      "alias": "D",
+      "accepted": 34,
+      "submitted": 300
+    },
+    {
+      "alias": "E",
+      "accepted": 4,
+      "submitted": 43
+    },
+    {
+      "alias": "F",
+      "accepted": 2,
+      "submitted": 14
+    },
+    {
+      "alias": "G",
+      "accepted": 2,
+      "submitted": 7
+    },
+    {
+      "alias": "H",
+      "accepted": 1,
+      "submitted": 18
+    },
+    {
+      "alias": "I",
+      "accepted": 0,
+      "submitted": 7
+    },
+    {
+      "alias": "J",
+      "accepted": 1,
+      "submitted": 25
+    },
+    {
+      "alias": "K",
+      "accepted": 11,
+      "submitted": 80
+    }
+  ],
+  "awards": {
+    "gold": 9,
+    "silver": 17,
+    "bronze": 25
+  }
+}
