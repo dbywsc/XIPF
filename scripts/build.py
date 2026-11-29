@@ -136,6 +136,7 @@ def parse_contest_data(filepath: Path) -> Contest:
         gold_count=gold_count,
         silver_count=silver_count,
         bronze_count=bronze_count,
+        individual=data.get("individual", False),
     )
 
 
@@ -965,6 +966,7 @@ def build():
             "no_awards": contest.no_awards,
             "unrated": contest.id in UNRATED_CONTESTS,
             "unratedNote": UNRATED_CONTESTS.get(contest.id),
+            "individual": contest.individual,
             "duration": contest.duration,
             "problems": [{"alias": p.alias, "accepted": p.accepted, "submitted": p.submitted} for p in contest.problems],
             "awards": {

@@ -61,6 +61,7 @@ class Contest:
     bronze_count: int = 0
     tier: str = ""  # final / regional / invitational / provincial / preliminary
     no_awards: bool = False  # True if source data has no real award info
+    individual: bool = False  # True for individual (个人赛) events
 
 
 @dataclass

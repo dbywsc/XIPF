@@ -52,7 +52,7 @@ function clearSearch() { sq.value = '' }
 
   <!-- Header -->
   <section style="margin-bottom:28px">
-    <h1 style="font-size:22px;font-weight:700;letter-spacing:-.3px;margin-bottom:4px">{{ data.title }}</h1>
+    <h1 style="font-size:22px;font-weight:700;letter-spacing:-.3px;margin-bottom:4px">{{ data.title }}<span v-if="data.individual" style="margin-left:8px;vertical-align:3px;font-size:11px;padding:3px 8px;border-radius:99px;background:var(--accent-glow);color:var(--accent);font-weight:600">个人赛</span></h1>
     <p class="muted" style="font-size:13.5px">{{ data.date||'日期待补充' }} · {{ data.teams.length }} 支队伍（正式 {{ data.teams.filter((t:any)=>t.official).length }}）</p>
     <p v-if="data.no_awards" style="margin-top:10px;padding:9px 16px;background:var(--gold-bg);color:var(--gold);font-size:13.5px;font-weight:500;border-radius:var(--r);border:1px solid rgba(251,191,36,.15)">本场比赛缺少奖项信息，未计入 Rating</p>
     <p v-if="data.unrated" style="margin-top:10px;padding:9px 16px;background:rgba(239,68,68,.08);color:#ef4444;font-size:13.5px;font-weight:500;border-radius:var(--r);border:1px solid rgba(239,68,68,.15)">{{ data.unratedNote || '本场比赛不计 Rating' }}</p>
@@ -84,7 +84,14 @@ function clearSearch() { sq.value = '' }
         <tr :class="{clickable:true,uo:!team.official}" @click="tg(team.id)">
           <td class="tnum"><span v-if="team.official" style="font-weight:600">{{ team.rank }}<span class="faint" style="font-weight:400;margin:0 2px">/</span>{{ team.official_rank }}</span><span v-else class="faint" style="font-style:italic">{{ team.rank }}</span></td>
           <td>{{ team.organization }}</td>
-          <td><span style="font-weight:500">{{ team.name }}</span><span v-if="team.girl_team" style="margin-left:5px;font-size:9.5px;padding:2px 6px;border-radius:99px;border:1px solid rgba(236,72,153,0.25);color:#ec4899;font-weight:500">女队</span><span v-if="team.members.length" class="faint" style="margin-left:5px;font-size:10px">{{ exp.has(team.id)?'▾':'▸' }}</span></td>
+          <td>
+            <template v-if="data.individual">
+              <router-link v-if="team.members[0]?.contestant_id" :to="`/contestant/${team.members[0].contestant_id}`" style="font-weight:500">{{ team.members[0].name }}</router-link>
+              <span v-else style="font-weight:500">{{ team.members[0]?.name }}</span>
+              <span class="faint" style="margin-left:6px;font-size:10px">{{ team.name }}</span>
+            </template>
+            <template v-else><span style="font-weight:500">{{ team.name }}</span><span v-if="team.girl_team" style="margin-left:5px;font-size:9.5px;padding:2px 6px;border-radius:99px;border:1px solid rgba(236,72,153,0.25);color:#ec4899;font-weight:500">女队</span><span v-if="team.members.length" class="faint" style="margin-left:5px;font-size:10px">{{ exp.has(team.id)?'▾':'▸' }}</span></template>
+          </td>
           <td v-if="!data.no_awards" class="tnum rt">
             <template v-if="tr[team._origIdx]"><span class="delta" :class="tr[team._origIdx].avgDelta>0?'d-up':tr[team._origIdx].avgDelta<0?'d-down':''">{{ fd(tr[team._origIdx].avgDelta) }}</span></template>
             <span v-else class="faint">-</span>
