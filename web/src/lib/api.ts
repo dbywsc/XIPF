@@ -12,7 +12,7 @@ export interface ContestSummary {
   id: string
   title: string
   date: string
-  tier: 'final' | 'regional' | 'invitational' | 'provincial' | 'preliminary'
+  tier: 'final' | 'regional' | 'invitational' | 'provincial' | 'preliminary' | 'other'
   no_awards?: boolean
   team_count: number
   official_count: number

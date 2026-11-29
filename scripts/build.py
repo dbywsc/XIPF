@@ -372,6 +372,10 @@ def classify_tier(contest_id: str, title: str, slug: str = "") -> str:
     cid = contest_id.lower()
     t = title.lower()
 
+    # Non-ICPC/CCPC events filed under an "other" category directory
+    if '-other-' in cid or cid.endswith('_other'):
+        return 'other'
+
     # Finals: CCPC Final or ICPC EC Final
     if 'ecfinal' in cid or cid.endswith('final_regional'):
         return 'final'

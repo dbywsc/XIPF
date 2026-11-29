@@ -22,7 +22,7 @@ _HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(_HERE))
 
 from xcpc_rating.model import Contest, Team, Member
-from xcpc_rating.engines.incremental import IncrementalEngine
+from xcpc_rating.engines.incremental import IncrementalEngine, UNRATED_CONTESTS
 from xcpc_rating.engines.school import SchoolEngine
 from xcpc_rating.tier import classify_tier
 
@@ -366,9 +366,11 @@ def main():
     player_ratings = compute_player_ratings(contests)
     print(f"  {len(player_ratings['leaderboard'])} players rated")
 
-    # Compute school ratings
+    # Compute school ratings (skip unrated contests — the school engine has no
+    # unrated handling and would otherwise rate them)
     print("Computing school ratings...")
-    school_ratings = compute_school_ratings(contests)
+    school_contests = [c for c in contests if c.id not in UNRATED_CONTESTS]
+    school_ratings = compute_school_ratings(school_contests)
     print(f"  {len(school_ratings)} schools rated")
 
     # Merge with XIPF IDs

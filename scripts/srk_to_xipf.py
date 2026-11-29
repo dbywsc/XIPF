@@ -119,6 +119,20 @@ def determine_medals(teams, series_data, target_tier: str = ""):
     official_sorted = sorted(eligible_teams, key=lambda t: (-t["solved"], t["penalty"]))
 
     if not target_series:
+        # No ICPC medal series: try award markers (award-gold/silver/bronze)
+        gold_m = sum(1 for t in teams if "award-gold" in t.get("_markers", set()))
+        silver_m = sum(1 for t in teams if "award-silver" in t.get("_markers", set()))
+        bronze_m = sum(1 for t in teams if "award-bronze" in t.get("_markers", set()))
+        if gold_m or silver_m or bronze_m:
+            for t in teams:
+                mk = t.get("_markers", set())
+                if "award-gold" in mk:
+                    t["medal"] = "gold"
+                elif "award-silver" in mk:
+                    t["medal"] = "silver"
+                elif "award-bronze" in mk:
+                    t["medal"] = "bronze"
+            return gold_m, silver_m, bronze_m
         # Default: 10%/20%/30%
         n = len(official_sorted)
         gold_count = max(1, (n * 1 + 9) // 10)

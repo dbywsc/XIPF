@@ -6,9 +6,9 @@ import { ratingColor } from '@/lib/colors'
 
 const route = useRoute(); const router = useRouter(); const data = ref<any>(null); const rdata = ref<any>(null)
 const loading = ref(true); const err = ref(false); const tiers = ref<Record<string,string>>({})
-const TL: Record<string,string> = {final:'决赛',regional:'区域赛',invitational:'邀请赛',provincial:'省赛',preliminary:'网络赛'}
-const TC: Record<string,string> = {final:'#ef4444',regional:'#3b82f6',invitational:'#fbbf24',provincial:'var(--fg3)',preliminary:'#8b5cf6'}
-const TO = ['final','regional','invitational','provincial','preliminary']
+const TL: Record<string,string> = {final:'决赛',regional:'区域赛',invitational:'邀请赛',provincial:'省赛',preliminary:'网络赛',other:'其他比赛'}
+const TC: Record<string,string> = {final:'#ef4444',regional:'#3b82f6',invitational:'#fbbf24',provincial:'var(--fg3)',preliminary:'#8b5cf6',other:'#64748b'}
+const TO = ['final','regional','invitational','provincial','preliminary','other']
 
 onMounted(async () => { try { const [d,r,cs] = await Promise.all([getContestant(route.params.id as string), getPlayerRatingDetail(route.params.id as string).catch(()=>null), getContests().catch(()=>[] as ContestSummary[])]); data.value=d; rdata.value=r; for(const c of cs) tiers.value[c.id]=c.tier||'provincial' } catch { err.value=true }; loading.value=false })
 

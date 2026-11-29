@@ -45,6 +45,7 @@ from ..model import Contest
 from ..tier import (
     TIER_FINAL,
     TIER_INVITATIONAL,
+    TIER_OTHER,
     TIER_PRELIMINARY,
     TIER_PROVINCIAL,
     TIER_REGIONAL,
@@ -67,6 +68,7 @@ SCHOOL_TIER_WEIGHTS = {
     TIER_INVITATIONAL: 0.8,
     TIER_PROVINCIAL: 0.5,
     TIER_PRELIMINARY: 1.0,
+    TIER_OTHER: 0.0,
 }
 # Performance cap: a school can prove at most this far above the strongest *other*
 # school present. Beating a weak field can't manufacture a sky-high performance,

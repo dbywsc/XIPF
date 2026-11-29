@@ -53,6 +53,7 @@ TIER_REGIONAL = "regional"
 TIER_INVITATIONAL = "invitational"
 TIER_PROVINCIAL = "provincial"
 TIER_PRELIMINARY = "preliminary"
+TIER_OTHER = "other"
 
 # Per-tier prestige weight: the multiplier on a contest's step before it updates
 # a member's rating. It scales how far a single result moves a rating (both up and
@@ -67,6 +68,7 @@ TIER_WEIGHTS = {
     TIER_INVITATIONAL: 0.8,
     TIER_PROVINCIAL: 0.7,
     TIER_PRELIMINARY: 1.3,
+    TIER_OTHER: 0.0,
 }
 
 # Per-tier rating ceiling (legacy cap mechanism). A contest of tier ``t`` cannot
@@ -80,6 +82,7 @@ TIER_CAPS = {
     TIER_INVITATIONAL: 2800.0,
     TIER_PROVINCIAL: 2300.0,
     TIER_PRELIMINARY: 3300.0,
+    TIER_OTHER: math.inf,
 }
 
 # Cap-mechanism shape constants (used only on the no-gates path). TAPER: the
@@ -184,6 +187,10 @@ def classify_tier(contest) -> str:
     # 4. Plain provincial category.
     if category == TIER_PROVINCIAL:
         return TIER_PROVINCIAL
+
+    # 4.5 Non-ICPC/CCPC events (filed under an "other" category directory).
+    if category == TIER_OTHER:
+        return TIER_OTHER
 
     # 5. Ordinary official ICPC / CCPC regional sites.
     if category in ("icpc", "ccpc"):

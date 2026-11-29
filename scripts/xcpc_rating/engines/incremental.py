@@ -165,6 +165,7 @@ TIER_GATES = {
     "invitational": 2000.0,
     "provincial": 1800.0,
     "preliminary": None,
+    "other": None,
 }
 
 # Tiered field floor: optionally lift every team's pre-contest LSE strength to
@@ -201,6 +202,7 @@ TIER_NET_TARGET = {
 UNRATED_CONTESTS = {
     "ccpc/ccpc2026/ccpc2026invitational-guizhou": "本场比赛题目存在问题，做 unrated 处理",
     "2026-ccpc-贵州_invitational": "本场比赛题目存在问题，做 unrated 处理",
+    "2026-other-太原理工": "非 ICPC/CCPC 官方赛事，做 unrated 处理",
 }
 
 

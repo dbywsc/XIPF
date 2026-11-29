@@ -11,8 +11,9 @@ const T: Record<string, { label: string; color: string }> = {
   invitational: { label: '邀请赛', color: '#fbbf24' },
   provincial: { label: '省赛', color: 'var(--fg3)' },
   preliminary: { label: '网络赛', color: '#8b5cf6' },
+  other: { label: '其他比赛', color: '#64748b' },
 }
-const TIERS = ['final', 'regional', 'invitational', 'provincial', 'preliminary']
+const TIERS = ['final', 'regional', 'invitational', 'provincial', 'preliminary', 'other']
 
 onMounted(async () => { contests.value = await getContests(); loading.value = false })
 
