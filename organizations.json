@@ -2179,8 +2179,10 @@
     },
     {
       "id": "org-d4b9cca1",
-      "canonical": "山西向阳信奥",
-      "aliases": [],
+      "canonical": "向阳信奥",
+      "aliases": [
+        "山西向阳信奥"
+      ],
       "province": "山西",
       "city": ""
     },

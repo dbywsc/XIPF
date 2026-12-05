@@ -389,10 +389,13 @@ def resolve_organizations(contest: Contest, orgs: dict, name_to_id: dict[str, st
     unmatched = set()
     for team in contest.teams:
         org_name = translate_org_name(team.organization)
-        team.organization = org_name
-        if org_name in name_to_id:
-            pass  # will be resolved to canonical later
+        oid = name_to_id.get(org_name)
+        if oid and oid in orgs:
+            # Aliases collapse into the canonical org name so that stats,
+            # records and per-org files merge on one entry.
+            team.organization = orgs[oid].canonical
         else:
+            team.organization = org_name
             unmatched.add(org_name)
     return unmatched
 
