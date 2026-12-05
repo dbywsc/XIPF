@@ -15,10 +15,10 @@ export async function initSearch() {
 
 export function searchContestant(query: string): SearchEntry[] {
   if (!fuseContestants || !query.trim()) return []
-  return fuseContestants.search(query.trim()).map(r => r.item).slice(0, 15)
+  return fuseContestants.search(query.trim()).map(r => r.item).slice(0, 100)
 }
 
 export function searchOrg(query: string): SearchEntry[] {
   if (!fuseOrganizations || !query.trim()) return []
-  return fuseOrganizations.search(query.trim()).map(r => r.item).slice(0, 15)
+  return fuseOrganizations.search(query.trim()).map(r => r.item).slice(0, 100)
 }
