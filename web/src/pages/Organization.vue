@@ -22,6 +22,17 @@ const filteredMembers = computed(() => {
 onMounted(async () => {
   try {
     let orgId = route.params.id as string
+    // Old-style name-based URLs (e.g. /org/向阳信奥): resolve the canonical id
+    if (!/^[a-zA-Z0-9-_]+$/.test(orgId)) {
+      try {
+        const allOrgs = await getOrganizations()
+        const hit = allOrgs.find((o: any) => o.name === orgId)
+        if (hit) {
+          router.replace(`/org/${hit.id}`)
+          orgId = hit.id
+        }
+      } catch {}
+    }
     // Check English-to-Chinese name mapping
     if (/^[a-zA-Z]/.test(orgId)) {
       try {

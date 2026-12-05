@@ -152,6 +152,60 @@ def merge():
                 c["org"] = data["organization"]
                 c["org_id"] = data.get("org_id", "")
 
+    # Update per-org member lists: drop merged-away contestants, refresh targets,
+    # and make sure a merged target shows up in its canonical org's member list.
+    orgs_dir = DIST_DIR / "organizations"
+    if orgs_dir.exists():
+        target_info: dict[str, dict] = {}
+        for t_id in set(id_remap.values()):
+            tf = contestants_dir / f"{t_id}.json"
+            if tf.exists():
+                td = load(tf)
+                target_info[t_id] = {
+                    "id": t_id,
+                    "name": td["name"],
+                    "record_count": len(td["records"]),
+                    "org_id": td.get("org_id", ""),
+                }
+        for of in orgs_dir.glob("*.json"):
+            org = load(of)
+            members = org.get("members", [])
+            changed = False
+            new_members = []
+            for m in members:
+                if m.get("id") in source_ids_to_remove:
+                    changed = True
+                    continue
+                if m.get("id") in target_info:
+                    m["record_count"] = target_info[m["id"]]["record_count"]
+                    changed = True
+                new_members.append(m)
+            if org.get("id") in {ti["org_id"] for ti in target_info.values()}:
+                existing = {m.get("id") for m in new_members}
+                for t_id, ti in target_info.items():
+                    if ti["org_id"] == org.get("id") and t_id not in existing:
+                        new_members.append({
+                            "id": t_id,
+                            "name": ti["name"],
+                            "record_count": ti["record_count"],
+                        })
+                        changed = True
+            if changed:
+                org["members"] = new_members
+                save(of, org)
+
+    # Drop merged-away players from the ratings list to avoid dead links
+    ratings_file = DIST_DIR / "players_ratings.json"
+    if ratings_file.exists():
+        ratings = load(ratings_file)
+        kept = [p for p in ratings if p.get("id") not in source_ids_to_remove]
+        if len(kept) != len(ratings):
+            save(ratings_file, kept)
+            for s_id in source_ids_to_remove:
+                rf = DIST_DIR / "players_ratings" / f"{s_id}.json"
+                if rf.exists():
+                    rf.unlink()
+
     # Rebuild search index
     search_index = [
         {"name": c["name"], "type": "contestant", "id": c["id"]}
