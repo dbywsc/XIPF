@@ -1,22 +1,32 @@
 <script setup lang="ts">
 import { ref, watch, onMounted } from 'vue'
-import { getPlayersRatings, type PlayerRating } from '@/lib/api'
+import { getPlayersRatings, getContestant, type PlayerRating } from '@/lib/api'
 import { initSearch, searchContestant } from '@/lib/search'
 import { ratingColor } from '@/lib/colors'
 
 const PAGE = 100
-const list = ref<PlayerRating[]>([]); const loading = ref(true)
+const list = ref<any[]>([]); const loading = ref(true)
 const q = ref(''); const all = ref<PlayerRating[]>([])
 const shown = ref(PAGE)
 const searching = ref(false)
 
 onMounted(async () => { await initSearch(); all.value = await getPlayersRatings().catch(() => []); list.value = all.value.slice(0, PAGE); loading.value = false })
 
-watch(q, v => {
+watch(q, async v => {
   if (!v.trim()) { searching.value = false; list.value = all.value.slice(0, PAGE); shown.value = PAGE; return }
   searching.value = true
-  const ids = new Set(searchContestant(v).map(r => r.id))
-  list.value = all.value.filter(p => ids.has(p.id))
+  const entries = searchContestant(v)
+  const ids = new Set(entries.map(r => r.id))
+  const rated = all.value.filter(p => ids.has(p.id))
+  const ratedIds = new Set(all.value.map(p => p.id))
+  const unknown = entries.filter(e => !ratedIds.has(e.id)).map(e => e.id)
+  const extra = (await Promise.all(unknown.map(async id => {
+    try {
+      const c = await getContestant(id)
+      return { id, name: c.name, org: c.organization, org_id: c.org_id, rating: null, contests: (c.records || []).length }
+    } catch { return null }
+  }))).filter(Boolean)
+  if (q.value.trim() === v.trim()) list.value = [...rated, ...extra]
 })
 
 function loadMore() { shown.value += PAGE; list.value = all.value.slice(0, shown.value) }
@@ -31,7 +41,8 @@ function loadMore() { shown.value += PAGE; list.value = all.value.slice(0, shown
       <tbody><tr v-for="(c,i) in list" :key="c.id" class="clickable row-anim" :style="{animationDelay:`${(i%PAGE)*10}ms`}" @click="$router.push(`/contestant/${c.id}`)">
         <td class="tnum muted">{{ i+1 }}</td><td style="font-weight:600;font-size:14px">{{ c.name }}</td><td class="muted" style="font-size:13px"><router-link :to="`/org/${c.org_id}`" @click.stop style="color:var(--fg3)">{{ c.org }}</router-link></td>
         <td class="tnum rt">
-          <template v-if="c.rating >= 3000">
+          <template v-if="c.rating === null"><span class="faint">-</span></template>
+          <template v-else-if="c.rating >= 3000">
             <span style="font-weight:650;color:var(--fg)">{{ c.rating.toFixed(0)[0] }}</span><span :style="{color:ratingColor(c.rating),fontWeight:650}">{{ c.rating.toFixed(0).slice(1) }}</span>
           </template>
           <span v-else :style="{color:ratingColor(c.rating),fontWeight:650}">{{ c.rating.toFixed(0) }}</span>

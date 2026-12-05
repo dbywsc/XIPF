@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { ref, computed, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { getOrganization, getPlayersRatings, getSchoolsRatings, getPlayerRatingDetail, getContest, getContestTeamRatings, getOrganizations, type PlayerRating, type SchoolRating } from '@/lib/api'
+import { getOrganization, getPlayersRatings, getSchoolsRatings, getContestTeamRatings, getOrganizations, type PlayerRating, type SchoolRating } from '@/lib/api'
 import { ratingColor } from '@/lib/colors'
 
 const route = useRoute(); const router = useRouter()
-const data = ref<any>(null); const members = ref<PlayerRating[]>([]); const loading = ref(true)
+const data = ref<any>(null); const members = ref<any[]>([]); const loading = ref(true)
 const sr = ref<number|null>(null); const sn = ref(0)
 const activeTab = ref<'players'|'records'>('players')
 const records = ref<any[]>([]); const recordsLoading = ref(false)
@@ -49,7 +49,18 @@ onMounted(async () => {
     const s = rt.find((x: SchoolRating) => x.name === od.name)
     sr.value = s?.rating ?? null
     sn.value = s?.contests ?? 0
-    members.value = pr.filter(p => p.org === od.name).sort((a, b) => (b.rating ?? -Infinity) - (a.rating ?? -Infinity))
+    // All members (incl. 打星/unofficial), ratings merged from the rated players list
+    const rmap = new Map<string, PlayerRating>()
+    for (const p of pr) rmap.set(p.id, p)
+    members.value = (od.members || [])
+      .map((m: any) => ({
+        id: m.id,
+        name: m.name,
+        org: od.name,
+        rating: rmap.get(m.id)?.rating ?? null,
+        contests: m.record_count ?? 0,
+      }))
+      .sort((a: any, b: any) => (b.rating ?? -Infinity) - (a.rating ?? -Infinity))
   } catch { data.value = null }
   loading.value = false
 })
@@ -58,76 +69,17 @@ async function loadRecords() {
   if (records.value.length > 0) return
   recordsLoading.value = true
   try {
-    const memberIds = members.value.map(m => m.id)
-    const details = await Promise.all(memberIds.map(id => getPlayerRatingDetail(id).catch(() => null)))
-    const contestMap = new Map<string, {
-      contest_id: string
-      contest_title: string
-      date: string
-      players: { name: string; id: string; rating_after: number; delta: number | null }[]
-      total_delta: number
-    }>()
-    for (let di = 0; di < details.length; di++) {
-      const detail = details[di]
-      if (!detail?.history) continue
-      const member = members.value[di]
-      for (let hi = 0; hi < detail.history.length; hi++) {
-        const cur = detail.history[hi]
-        const prev = hi > 0 ? detail.history[hi - 1] : null
-        const delta = prev ? cur.rating - prev.rating : null
-        if (!contestMap.has(cur.contest_id)) {
-          contestMap.set(cur.contest_id, {
-            contest_id: cur.contest_id,
-            contest_title: cur.contest_title,
-            date: cur.date,
-            players: [],
-            total_delta: 0,
-          })
-        }
-        const entry = contestMap.get(cur.contest_id)!
-        entry.players.push({
-          name: member.name,
-          id: member.id,
-          rating_after: cur.rating,
-          delta,
-        })
-        if (delta !== null) entry.total_delta += delta
-      }
-    }
-    const rawRecords = [...contestMap.values()].sort((a, b) => b.date.localeCompare(a.date))
-    const contestIds = rawRecords.map(r => r.contest_id)
-    const [contestDetails, contestRatings] = await Promise.all([
-      Promise.all(contestIds.map(id => getContest(id).catch(() => null))),
-      Promise.all(contestIds.map(id => getContestTeamRatings(id).catch(() => ({ teams: [] })))),
-    ])
-    const withRanks = rawRecords.map((rec, idx) => {
-      const cd = contestDetails[idx]
-      const cr = contestRatings[idx]
-      let rank: number | null = null
-      let totalOrgs: number | null = null
-      let bestTeam: string | null = null
-      let bestTeamIdx: number = -1
-      let ratingDelta: number | null = null
-      if (cd?.teams) {
-        const officialTeams = cd.teams.filter((t: any) => t.official)
-        const orgNames = new Set(officialTeams.map((t: any) => t.organization))
-        totalOrgs = orgNames.size
-        const schoolTeams = officialTeams.filter((t: any) => t.organization === data.value.name)
-        if (schoolTeams.length > 0) {
-          const best = schoolTeams.reduce((a: any, b: any) => (a.official_rank || a.rank) < (b.official_rank || b.rank) ? a : b)
-          rank = best.official_rank || best.rank
-          bestTeam = best.name
-          // Find the original index of this team in the contest for rating lookup
-          bestTeamIdx = cd.teams.findIndex((t: any) => t.id === best.id)
-        }
-      }
-      // Get school rating delta from contest ratings (best team's avgDelta)
-      if (bestTeamIdx >= 0 && cr?.teams?.[bestTeamIdx]) {
-        ratingDelta = cr.teams[bestTeamIdx].avgDelta ?? null
-      }
-      return { ...rec, rank, totalOrgs, bestTeam, ratingDelta }
+    const rawRecords = (data.value?.records || []) as any[]
+    const ids = [...new Set(rawRecords.map((r: any) => r.contest_id))]
+    const ratingsMap = new Map<string, any>()
+    await Promise.all(ids.map(async id => {
+      try { ratingsMap.set(id, await getContestTeamRatings(id)) } catch {}
+    }))
+    records.value = rawRecords.map((rec: any) => {
+      const cr = ratingsMap.get(rec.contest_id)
+      const td = cr?.teams?.[rec.team_index]
+      return { ...rec, ratingDelta: td?.avgDelta ?? null }
     })
-    records.value = withRanks
   } catch {}
   recordsLoading.value = false
 }
@@ -188,7 +140,8 @@ function switchTab(t: 'players'|'records') {
       <tbody><tr v-for="m in filteredMembers" :key="m.id" class="clickable row-anim" :style="{animationDelay:`${filteredMembers.indexOf(m)*25}ms`}" @click="router.push(`/contestant/${m.id}`)">
         <td style="font-weight:600;font-size:14px">{{ m.name }}</td>
         <td class="tnum rt">
-          <template v-if="m.rating >= 3000">
+          <template v-if="m.rating === null"><span class="faint">-</span></template>
+          <template v-else-if="m.rating >= 3000">
             <span style="font-weight:650;color:var(--fg)">{{ m.rating.toFixed(0)[0] }}</span><span :style="{color:ratingColor(m.rating),fontWeight:650}">{{ m.rating.toFixed(0).slice(1) }}</span>
           </template>
           <span v-else :style="{color:ratingColor(m.rating),fontWeight:650}">{{ m.rating.toFixed(0) }}</span>
@@ -208,9 +161,9 @@ function switchTab(t: 'players'|'records') {
         <tbody><tr v-for="rec in records" :key="rec.contest_id">
           <td class="tnum muted" style="font-size:13px;width:90px;white-space:nowrap">{{ rec.date }}</td>
           <td><router-link :to="`/contest/${rec.contest_id}`" style="color:var(--accent);font-size:13.5px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ rec.contest_title }}</router-link></td>
-          <td style="width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;color:var(--fg3)">{{ rec.bestTeam || '-' }}</td>
+          <td style="width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;color:var(--fg3)">{{ rec.team_name || '-' }}<span v-if="rec.official === false" style="margin-left:4px;font-size:10px;padding:1px 5px;border-radius:99px;border:1px solid var(--line3);color:var(--fg4)">打星</span></td>
           <td class="tnum rt" style="font-size:13px;width:80px">
-            <span v-if="rec.rank !== null && rec.totalOrgs !== null">{{ rec.rank }}/{{ rec.totalOrgs }}</span>
+            <span v-if="rec.rank">{{ rec.rank }}<span class="faint" style="margin:0 1px">/</span>{{ rec.total_orgs }}</span>
             <span v-else class="faint">-</span>
           </td>
           <td class="tnum rt" style="width:90px">

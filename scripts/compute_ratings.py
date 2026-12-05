@@ -404,10 +404,14 @@ def main():
     print(f"Wrote {len(player_history)} player rating detail files")
 
     # 3. schools_ratings.json — school leaderboard sorted by rating desc
+    import hashlib
+    def _org_id(name: str) -> str:
+        return org_name_to_id.get(name) or "org-" + hashlib.md5(name.encode()).hexdigest()[:10]
+
     schools_output = []
     for s in school_ratings:
         org_name = s["org"]
-        org_id = org_name_to_id.get(org_name, org_name.lower().replace(" ", "-"))
+        org_id = _org_id(org_name)
         schools_output.append({
             "id": org_id,
             "name": org_name,

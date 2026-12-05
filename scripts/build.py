@@ -22,6 +22,50 @@ CONTESTS_DIR = ROOT / "contests"
 DIST_DIR = ROOT / "dist"
 ORGS_FILE = ROOT / "organizations.json"
 
+# Chinese slug token → ASCII (URLs must not contain CJK characters)
+_CJK_SLUG_MAP = {
+    "上海": "shanghai", "东北": "dongbei", "乐山": "leshan", "内蒙古": "neimenggu",
+    "北京": "beijing", "南京": "nanjing", "南昌": "nanchang", "厦门": "xiamen",
+    "合肥": "hefei", "吉林": "jilin", "哈尔滨": "harbin", "四川": "sichuan",
+    "太原理工": "taiyuanligong", "安徽": "anhui", "山东": "shandong",
+    "广东": "guangdong", "广州": "guangzhou", "广西": "guangxi", "成都": "chengdu",
+    "昆明": "kunming", "杭州": "hangzhou", "桂林": "guilin", "武汉": "wuhan",
+    "江苏": "jiangsu", "江西": "jiangxi", "沈阳": "shenyang", "河北": "hebei",
+    "河南": "henan", "济南": "jinan", "浙江": "zhejiang", "深圳": "shenzhen",
+    "湖北": "hubei", "湖南": "hunan", "湘潭": "xiangtan", "澳门": "macau",
+    "福州": "fuzhou", "秦皇岛": "qinhuangdao", "荆州": "jingzhou", "西安": "xian",
+    "贵州": "guizhou", "辽宁": "liaoning", "郑州": "zhengzhou", "重庆": "chongqing",
+    "长春": "changchun", "陕西": "shaanxi", "香港": "hongkong", "黑龙江": "heilongjiang",
+    "天津": "tianjin", "长沙": "changsha", "青岛": "qingdao", "大连": "dalian",
+    "南宁": "nanning", "焦作": "jiaozuo", "徐州": "xuzhou", "宁波": "ningbo",
+    "金华": "jinhua", "牡丹江": "mudanjiang", "鞍山": "anshan",
+    "乌鲁木齐": "wulumuqi", "南阳": "nanyang", "山西": "shanxi", "甘肃": "gansu",
+    "宁夏": "ningxia", "云南": "yunnan", "海南": "hainan", "台湾": "taiwan",
+}
+
+
+def _ascii_token(tok: str) -> str:
+    """Transliterate one slug token to ASCII; unknown CJK tokens fall back to a hash."""
+    if all(ord(c) < 128 for c in tok):
+        return tok
+    if tok in _CJK_SLUG_MAP:
+        return _CJK_SLUG_MAP[tok]
+    import hashlib
+    return "c" + hashlib.md5(tok.encode()).hexdigest()[:6]
+
+
+def ascii_slug(slug: str) -> str:
+    """Make a directory slug URL-safe (no CJK characters)."""
+    return "_".join(_ascii_token(t) for t in slug.split("_"))
+
+
+def make_org_id(name: str, given: str = "") -> str:
+    """Stable ASCII org id: keep an existing ASCII id, else hash the canonical name."""
+    import hashlib
+    if given and all(ord(c) < 128 for c in given):
+        return given
+    return "org-" + hashlib.md5(name.encode()).hexdigest()[:10]
+
 
 def load_json(path: Path) -> dict:
     with open(path, encoding="utf-8") as f:
@@ -120,10 +164,10 @@ def parse_contest_data(filepath: Path) -> Contest:
     year_dir = filepath.parent.parent.parent.name
     if year_dir.isdigit():
         # 3-level: contests/2026/icpc/南昌_invitational → 2026-icpc-南昌_invitational
-        contest_id = f"{year_dir}-{category_dir}-{contest_id}"
+        contest_id = f"{year_dir}-{category_dir}-{ascii_slug(contest_id)}"
     elif category_dir.isdigit():
         # 2-level: contests/2026/北京 → 2026-北京
-        contest_id = f"{category_dir}-{contest_id}"
+        contest_id = f"{category_dir}-{ascii_slug(contest_id)}"
 
     return Contest(
         id=contest_id,
@@ -247,10 +291,10 @@ def parse_srk(filepath: Path) -> Contest:
     year_dir = filepath.parent.parent.parent.name
     if year_dir.isdigit():
         # 3-level: contests/2026/icpc/南昌_invitational
-        contest_id = f"{year_dir}-{category_dir}-{contest_id}"
+        contest_id = f"{year_dir}-{category_dir}-{ascii_slug(contest_id)}"
     elif category_dir.isdigit():
         # 2-level: contests/2026/北京
-        contest_id = f"{category_dir}-{contest_id}"
+        contest_id = f"{category_dir}-{ascii_slug(contest_id)}"
 
     return Contest(
         id=contest_id,
@@ -297,8 +341,9 @@ def load_organizations():
     data = load_json(ORGS_FILE)
 
     for org_data in data.get("organizations", []):
+        oid = make_org_id(org_data["canonical"], org_data.get("id", ""))
         org = Organization(
-            id=org_data["id"],
+            id=oid,
             canonical=org_data["canonical"],
             aliases=org_data.get("aliases", []),
             province=org_data.get("province", ""),
@@ -920,7 +965,7 @@ def build():
         ],
         "organizations": [
             {
-                "id": name_to_id.get(org_name, sanitize_id(org_name)),
+                "id": name_to_id.get(org_name) or make_org_id(org_name),
                 "name": org_name,
                 **stats,
             }
@@ -931,7 +976,7 @@ def build():
                 "id": c.id,
                 "name": c.name,
                 "org": c.organization,
-                "org_id": name_to_id.get(c.organization, sanitize_id(c.organization)),
+                "org_id": name_to_id.get(c.organization) or make_org_id(c.organization),
                 "medals": c.medal_summary,
                 "record_count": len(c.records),
             }
@@ -941,7 +986,7 @@ def build():
             {"name": c.name, "type": "contestant", "id": c.id}
             for c in all_contestants.values()
         ] + [
-            {"name": name, "type": "organization", "id": name_to_id.get(name, name.lower().replace(" ", "-"))}
+            {"name": name, "type": "organization", "id": name_to_id.get(name) or make_org_id(name)}
             for name in all_org_stats
         ],
     }
@@ -955,6 +1000,41 @@ def build():
     with open(DIST_DIR / "search_index.json", "w", encoding="utf-8") as f:
         json.dump(summary["search_index"], f, ensure_ascii=False, indent=2)
     print(f"Wrote split data ({len(summary['contests'])} contests, {len(summary['contestants'])} contestants, {len(summary['organizations'])} orgs)")
+
+    # Aggregate per-org participation (members incl. 打星/unofficial, and per-contest records)
+    org_members: dict[str, list] = defaultdict(list)
+    for c in all_contestants.values():
+        org_members[c.organization].append({
+            "id": c.id,
+            "name": c.name,
+            "record_count": len(c.records),
+        })
+
+    org_records: dict[str, list] = defaultdict(list)
+    for contest in all_contests:
+        total_official_orgs = len({t.organization for t in contest.teams if t.official})
+        best: dict[str, tuple] = {}
+        for idx, t in enumerate(contest.teams):
+            if not t.organization:
+                continue
+            cur = best.get(t.organization)
+            if cur is None:
+                best[t.organization] = (idx, t)
+            else:
+                _, ct = cur
+                if (t.official and not ct.official) or (t.official == ct.official and t.rank < ct.rank):
+                    best[t.organization] = (idx, t)
+        for org_name, (idx, t) in best.items():
+            org_records[org_name].append({
+                "contest_id": contest.id,
+                "contest_title": contest.title,
+                "date": contest.date,
+                "team_name": t.name,
+                "team_index": idx,
+                "rank": t.official_rank if t.official else t.rank,
+                "official": t.official,
+                "total_orgs": total_official_orgs if t.official else len(contest.teams),
+            })
 
     # 2. Per-contest JSON
     for contest in all_contests:
@@ -1012,7 +1092,7 @@ def build():
             "name": contestant.name,
             "gender": contestant.gender,
             "organization": contestant.organization,
-            "org_id": name_to_id.get(contestant.organization, contestant.organization.lower().replace(" ", "-")),
+            "org_id": name_to_id.get(contestant.organization) or make_org_id(contestant.organization),
             "records": [
                 {
                     "contest_id": r.contest_id,
@@ -1039,11 +1119,13 @@ def build():
 
     # 4. Organizations JSON
     for org_name, stats in all_org_stats.items():
-        org_id = name_to_id.get(org_name, sanitize_id(org_name))
+        org_id = name_to_id.get(org_name) or make_org_id(org_name)
         org_output = {
             "id": org_id,
             "name": org_name,
             "stats": stats,
+            "members": sorted(org_members.get(org_name, []), key=lambda m: m["name"]),
+            "records": sorted(org_records.get(org_name, []), key=lambda r: r["date"], reverse=True),
         }
         # Add canonical info if available
         if org_name in name_to_id and name_to_id[org_name] in orgs:

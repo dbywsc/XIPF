@@ -201,8 +201,8 @@ TIER_NET_TARGET = {
 # Maps contest id to the reason shown on the contest page.
 UNRATED_CONTESTS = {
     "ccpc/ccpc2026/ccpc2026invitational-guizhou": "本场比赛题目存在问题，做 unrated 处理",
-    "2026-ccpc-贵州_invitational": "本场比赛题目存在问题，做 unrated 处理",
-    "2026-other-太原理工": "非 ICPC/CCPC 官方赛事，做 unrated 处理",
+    "2026-ccpc-guizhou_invitational": "本场比赛题目存在问题，做 unrated 处理",
+    "2026-other-taiyuanligong": "非 ICPC/CCPC 官方赛事，做 unrated 处理",
 }
 
 
